@@ -1,0 +1,27 @@
+{
+  "quick_look": {
+    "product_id": "prod_U6aTrcLRPoUnmv",
+    "price_id": "price_1T8NIGE9sEaMDXOZl3qnMubf",
+    "amount": 900
+  },
+  "city_report": {
+    "product_id": "prod_U6aTq4KR6ArpnS",
+    "price_id": "price_1T8NIGE9sEaMDXOZhfaTUqOE",
+    "amount": 2900
+  },
+  "metro_bundle": {
+    "product_id": "prod_U6aTvyvrbVZRuk",
+    "price_id": "price_1T8NIHE9sEaMDXOZscyLoAth",
+    "amount": 4900
+  },
+  "national_pack": {
+    "product_id": "prod_U6aT6ju5T93BBO",
+    "price_id": "price_1T8NIIE9sEaMDXOZuxN5vRdJ",
+    "amount": 9900
+  },
+  "monthly_sub": {
+    "product_id": "prod_U6aTooVrqU23U3",
+    "price_id": "price_1T8NIIE9sEaMDXOZJ0R48nnH",
+    "amount": 999
+  }
+}
