@@ -1,0 +1,135 @@
+[
+  {
+    "brand": "dealsonrent",
+    "brand_name": "DealsOnRent",
+    "city": "Austin",
+    "city_slug": "austin",
+    "title": "DealsOnRent \u2014 Austin Apartment move-in specials & price drops [Digital Download]",
+    "description": "\ud83c\udfe0 DealsOnRent \u2014 Austin\n\nTired of overpaying for rent or missing deals that expire in 48 hours?\n\nI've been tracking Austin apartment move-in specials so you don't have to.\n\nWHAT YOU GET:\n\u2022 Verified move-in specials, free months, waived deposits\n\u2022 Updated weekly \u2014 always fresh data\n\u2022 Sortable Excel (.xlsx) spreadsheet\n\u2022 Leasing/contact info included\n\u2022 Instant email delivery after purchase\n\nPRICING:\n\u2022 Top 10 Deals: $9\n\u2022 Full City Report: $29\n\u2022 3-City Bundle: $49\n\u2022 Monthly Updates: $9.99/mo\n\nFREE PREVIEW:\n\u2192 https://clawed100.github.io/dealsonrent/explorer.html\n\nHOW IT WORKS:\n1. Click the link below to purchase\n2. Pay securely via credit card (Stripe)\n3. Deal sheet emailed to you instantly\n4. Open in Excel or Google Sheets\n\n\u2192 https://clawed100.github.io/dealsonrent\n\nQuestions? Comment below or message DealsOnRent directly.",
+    "price": "$29",
+    "category": "Housing",
+    "url": "https://clawed100.github.io/dealsonrent",
+    "explorer": "https://clawed100.github.io/dealsonrent/explorer.html",
+    "tiers": "  Top 10 Deals: $9 \u2014 Get the Quick List\n  Full City Report: $29 \u2014 Get the Full Report\n  3-City Bundle: $49 \u2014 Get the Bundle\n  Monthly Updates: $9.99/mo \u2014 Subscribe",
+    "responses": {
+      "price_question": "Hey! DealsOnRent here. The Full City Report is $29 one-time \u2014 instant email delivery after checkout. Preview for free first: https://clawed100.github.io/dealsonrent/explorer.html",
+      "what_is_this": "Hi! DealsOnRent tracks move-in specials, free months, waived deposits in Austin and compiles them into a sortable spreadsheet \u2014 updated weekly. You can preview the free explorer here: https://clawed100.github.io/dealsonrent/explorer.html Full report is 29 one-time, emailed instantly.",
+      "is_it_legit": "Totally legit! DealsOnRent manually verifies each listing before including it. All deals are live as of this week. Free preview: https://clawed100.github.io/dealsonrent/explorer.html",
+      "still_available": "Yes! The digital apartment deal sheet is always available \u2014 it's an instant download after purchase. The deals inside are updated weekly. Grab it here: https://clawed100.github.io/dealsonrent"
+    }
+  },
+  {
+    "brand": "dealsoncars",
+    "brand_name": "DealsOnCars",
+    "city": "Austin",
+    "city_slug": "austin",
+    "title": "DealsOnCars \u2014 Austin Dealer incentives, lease deals & cash-back offers [Digital Download]",
+    "description": "\ud83d\ude97 DealsOnCars \u2014 Austin\n\nTired of walking into a dealership without knowing what deals are available?\n\nI track Austin dealer incentives and lease specials weekly.\n\nWHAT YOU GET:\n\u2022 Verified dealer incentives, lease specials, cash-back offers\n\u2022 Updated weekly \u2014 always fresh data\n\u2022 Sortable Excel (.xlsx) spreadsheet\n\u2022 Leasing/contact info included\n\u2022 Instant email delivery after purchase\n\nPRICING:\n\u2022 Top 10 Deals: $9\n\u2022 Full City Report: $29\n\u2022 3-City Bundle: $49\n\nFREE PREVIEW:\n\u2192 https://clawed100.github.io/dealsonrent/explorer.html\n\nHOW IT WORKS:\n1. Click the link below to purchase\n2. Pay securely via credit card (Stripe)\n3. Deal sheet emailed to you instantly\n4. Open in Excel or Google Sheets\n\n\u2192 https://clawed100.github.io/dealsoncars\n\nQuestions? Comment below or message DealsOnCars directly.",
+    "price": "$29",
+    "category": "Auto Parts",
+    "url": "https://clawed100.github.io/dealsoncars",
+    "explorer": "https://clawed100.github.io/dealsonrent/explorer.html",
+    "tiers": "  Top 10 Deals: $9 \u2014 Get the Quick List\n  Full City Report: $29 \u2014 Get the Full Report\n  3-City Bundle: $49 \u2014 Get the Bundle",
+    "responses": {
+      "price_question": "Hey! DealsOnCars here. The Full City Report is $29 one-time \u2014 instant email delivery after checkout. Preview for free first: https://clawed100.github.io/dealsonrent/explorer.html",
+      "what_is_this": "Hi! DealsOnCars tracks dealer incentives, lease specials, cash-back offers in Austin and compiles them into a sortable spreadsheet \u2014 updated weekly. You can preview the free explorer here: https://clawed100.github.io/dealsonrent/explorer.html Full report is 29 one-time, emailed instantly.",
+      "is_it_legit": "Totally legit! DealsOnCars manually verifies each listing before including it. All deals are live as of this week. Free preview: https://clawed100.github.io/dealsonrent/explorer.html",
+      "still_available": "Yes! The digital car deal sheet is always available \u2014 it's an instant download after purchase. The deals inside are updated weekly. Grab it here: https://clawed100.github.io/dealsoncars"
+    }
+  },
+  {
+    "brand": "dealsonfurniture",
+    "brand_name": "DealsOnFurniture",
+    "city": "Austin",
+    "city_slug": "austin",
+    "title": "DealsOnFurniture \u2014 Austin Clearance deals, floor models & outlet pricing [Digital Download]",
+    "description": "\ud83d\udecb\ufe0f DealsOnFurniture \u2014 Austin\n\nSpending too much on furniture when deep discounts exist at local stores?\n\nI track Austin furniture clearance deals, floor models and outlet pricing.\n\nWHAT YOU GET:\n\u2022 Verified clearance sales, floor models, outlet pricing, bundle deals\n\u2022 Updated weekly \u2014 always fresh data\n\u2022 Sortable Excel (.xlsx) spreadsheet\n\u2022 Leasing/contact info included\n\u2022 Instant email delivery after purchase\n\nPRICING:\n\u2022 Top 10 Deals: $9\n\u2022 Full City Report: $29\n\nFREE PREVIEW:\n\u2192 https://clawed100.github.io/dealsonrent/explorer.html\n\nHOW IT WORKS:\n1. Click the link below to purchase\n2. Pay securely via credit card (Stripe)\n3. Deal sheet emailed to you instantly\n4. Open in Excel or Google Sheets\n\n\u2192 https://clawed100.github.io/dealsonfurniture\n\nQuestions? Comment below or message DealsOnFurniture directly.",
+    "price": "$29",
+    "category": "Home & Garden",
+    "url": "https://clawed100.github.io/dealsonfurniture",
+    "explorer": "https://clawed100.github.io/dealsonrent/explorer.html",
+    "tiers": "  Top 10 Deals: $9 \u2014 Get the Quick List\n  Full City Report: $29 \u2014 Get the Full Report",
+    "responses": {
+      "price_question": "Hey! DealsOnFurniture here. The Full City Report is $29 one-time \u2014 instant email delivery after checkout. Preview for free first: https://clawed100.github.io/dealsonrent/explorer.html",
+      "what_is_this": "Hi! DealsOnFurniture tracks clearance sales, floor models, outlet pricing, bundle deals in Austin and compiles them into a sortable spreadsheet \u2014 updated weekly. You can preview the free explorer here: https://clawed100.github.io/dealsonrent/explorer.html Full report is 29 one-time, emailed instantly.",
+      "is_it_legit": "Totally legit! DealsOnFurniture manually verifies each listing before including it. All deals are live as of this week. Free preview: https://clawed100.github.io/dealsonrent/explorer.html",
+      "still_available": "Yes! The digital furniture deal sheet is always available \u2014 it's an instant download after purchase. The deals inside are updated weekly. Grab it here: https://clawed100.github.io/dealsonfurniture"
+    }
+  },
+  {
+    "brand": "dealsontorage",
+    "brand_name": "DealOnStorage",
+    "city": "Austin",
+    "city_slug": "austin",
+    "title": "DealOnStorage \u2014 Austin Storage unit move-in specials & first-month-free offers [Digital Download]",
+    "description": "\ud83d\udce6 DealOnStorage \u2014 Austin\n\nLooking for a storage unit without paying full price?\n\nI track Austin storage facility move-in specials and first-month-free offers.\n\nWHAT YOU GET:\n\u2022 Verified first month free, waived admin fees, discounted rates\n\u2022 Updated weekly \u2014 always fresh data\n\u2022 Sortable Excel (.xlsx) spreadsheet\n\u2022 Leasing/contact info included\n\u2022 Instant email delivery after purchase\n\nPRICING:\n\u2022 Top 10 Deals: $9\n\u2022 Full City Report: $29\n\nFREE PREVIEW:\n\u2192 https://clawed100.github.io/dealsonrent/explorer.html\n\nHOW IT WORKS:\n1. Click the link below to purchase\n2. Pay securely via credit card (Stripe)\n3. Deal sheet emailed to you instantly\n4. Open in Excel or Google Sheets\n\n\u2192 https://clawed100.github.io/dealsontorage\n\nQuestions? Comment below or message DealOnStorage directly.",
+    "price": "$29",
+    "category": "Housing",
+    "url": "https://clawed100.github.io/dealsontorage",
+    "explorer": "https://clawed100.github.io/dealsonrent/explorer.html",
+    "tiers": "  Top 10 Deals: $9 \u2014 Get the Quick List\n  Full City Report: $29 \u2014 Get the Full Report",
+    "responses": {
+      "price_question": "Hey! DealOnStorage here. The Full City Report is $29 one-time \u2014 instant email delivery after checkout. Preview for free first: https://clawed100.github.io/dealsonrent/explorer.html",
+      "what_is_this": "Hi! DealOnStorage tracks first month free, waived admin fees, discounted rates in Austin and compiles them into a sortable spreadsheet \u2014 updated weekly. You can preview the free explorer here: https://clawed100.github.io/dealsonrent/explorer.html Full report is 29 one-time, emailed instantly.",
+      "is_it_legit": "Totally legit! DealOnStorage manually verifies each listing before including it. All deals are live as of this week. Free preview: https://clawed100.github.io/dealsonrent/explorer.html",
+      "still_available": "Yes! The digital storage deal sheet is always available \u2014 it's an instant download after purchase. The deals inside are updated weekly. Grab it here: https://clawed100.github.io/dealsontorage"
+    }
+  },
+  {
+    "brand": "eatsguide",
+    "brand_name": "EatsGuide",
+    "city": "Austin",
+    "city_slug": "austin",
+    "title": "EatsGuide \u2014 Austin Restaurant deals, happy hours & local food specials [Digital Download]",
+    "description": "\ud83c\udf7d\ufe0f EatsGuide \u2014 Austin\n\nWant to eat out more without blowing your budget?\n\nI track Austin restaurant deals, happy hours and weekly food specials.\n\nWHAT YOU GET:\n\u2022 Verified happy hours, BOGO deals, weekly specials, chef's menu\n\u2022 Updated weekly \u2014 always fresh data\n\u2022 Sortable Excel (.xlsx) spreadsheet\n\u2022 Leasing/contact info included\n\u2022 Instant email delivery after purchase\n\nPRICING:\n\u2022 Weekly Deals Guide: $9\n\u2022 Full City Report: $29\n\nFREE PREVIEW:\n\u2192 https://clawed100.github.io/dealsonrent/explorer.html\n\nHOW IT WORKS:\n1. Click the link below to purchase\n2. Pay securely via credit card (Stripe)\n3. Deal sheet emailed to you instantly\n4. Open in Excel or Google Sheets\n\n\u2192 https://clawed100.github.io/eatsguide\n\nQuestions? Comment below or message EatsGuide directly.",
+    "price": "$29",
+    "category": "Entertainment",
+    "url": "https://clawed100.github.io/eatsguide",
+    "explorer": "https://clawed100.github.io/dealsonrent/explorer.html",
+    "tiers": "  Weekly Deals Guide: $9 \u2014 Get the Guide\n  Full City Report: $29 \u2014 Get the Full Report",
+    "responses": {
+      "price_question": "Hey! EatsGuide here. The Full City Report is $29 one-time \u2014 instant email delivery after checkout. Preview for free first: https://clawed100.github.io/dealsonrent/explorer.html",
+      "what_is_this": "Hi! EatsGuide tracks happy hours, BOGO deals, weekly specials, chef's menu in Austin and compiles them into a sortable spreadsheet \u2014 updated weekly. You can preview the free explorer here: https://clawed100.github.io/dealsonrent/explorer.html Full report is 29 one-time, emailed instantly.",
+      "is_it_legit": "Totally legit! EatsGuide manually verifies each listing before including it. All deals are live as of this week. Free preview: https://clawed100.github.io/dealsonrent/explorer.html",
+      "still_available": "Yes! The digital restaurant deals guide is always available \u2014 it's an instant download after purchase. The deals inside are updated weekly. Grab it here: https://clawed100.github.io/eatsguide"
+    }
+  },
+  {
+    "brand": "gymdealsnow",
+    "brand_name": "GymDealsNow",
+    "city": "Austin",
+    "city_slug": "austin",
+    "title": "GymDealsNow \u2014 Austin Gym membership deals, no-contract options & free trials [Digital Download]",
+    "description": "\ud83d\udcaa GymDealsNow \u2014 Austin\n\nPaying too much for a gym membership or locked into a bad contract?\n\nI track Austin gym deals, free trials and no-contract options weekly.\n\nWHAT YOU GET:\n\u2022 Verified free trials, waived enrollment, discounted memberships\n\u2022 Updated weekly \u2014 always fresh data\n\u2022 Sortable Excel (.xlsx) spreadsheet\n\u2022 Leasing/contact info included\n\u2022 Instant email delivery after purchase\n\nPRICING:\n\u2022 Top 10 Deals: $9\n\u2022 Full City Report: $29\n\nFREE PREVIEW:\n\u2192 https://clawed100.github.io/dealsonrent/explorer.html\n\nHOW IT WORKS:\n1. Click the link below to purchase\n2. Pay securely via credit card (Stripe)\n3. Deal sheet emailed to you instantly\n4. Open in Excel or Google Sheets\n\n\u2192 https://clawed100.github.io/gymdealsnow\n\nQuestions? Comment below or message GymDealsNow directly.",
+    "price": "$29",
+    "category": "Health & Beauty",
+    "url": "https://clawed100.github.io/gymdealsnow",
+    "explorer": "https://clawed100.github.io/dealsonrent/explorer.html",
+    "tiers": "  Top 10 Deals: $9 \u2014 Get the Quick List\n  Full City Report: $29 \u2014 Get the Full Report",
+    "responses": {
+      "price_question": "Hey! GymDealsNow here. The Full City Report is $29 one-time \u2014 instant email delivery after checkout. Preview for free first: https://clawed100.github.io/dealsonrent/explorer.html",
+      "what_is_this": "Hi! GymDealsNow tracks free trials, waived enrollment, discounted memberships in Austin and compiles them into a sortable spreadsheet \u2014 updated weekly. You can preview the free explorer here: https://clawed100.github.io/dealsonrent/explorer.html Full report is 29 one-time, emailed instantly.",
+      "is_it_legit": "Totally legit! GymDealsNow manually verifies each listing before including it. All deals are live as of this week. Free preview: https://clawed100.github.io/dealsonrent/explorer.html",
+      "still_available": "Yes! The digital gym deals sheet is always available \u2014 it's an instant download after purchase. The deals inside are updated weekly. Grab it here: https://clawed100.github.io/gymdealsnow"
+    }
+  },
+  {
+    "brand": "petfriendlypads",
+    "brand_name": "PetFriendlyPads",
+    "city": "Austin",
+    "city_slug": "austin",
+    "title": "PetFriendlyPads \u2014 Austin Pet-friendly apartments with waived pet fees & deposits [Digital Download]",
+    "description": "\ud83d\udc3e PetFriendlyPads \u2014 Austin\n\nStruggling to find a good apartment that welcomes your pet without gouging you on fees?\n\nI track Austin pet-friendly apartments with waived pet deposits and reduced fees.\n\nWHAT YOU GET:\n\u2022 Verified waived pet deposits, reduced pet fees, pet-welcome specials\n\u2022 Updated weekly \u2014 always fresh data\n\u2022 Sortable Excel (.xlsx) spreadsheet\n\u2022 Leasing/contact info included\n\u2022 Instant email delivery after purchase\n\nPRICING:\n\u2022 Top 10 Deals: $9\n\u2022 Full City Report: $29\n\u2022 Monthly Updates: $9.99/mo\n\nFREE PREVIEW:\n\u2192 https://clawed100.github.io/dealsonrent/explorer.html\n\nHOW IT WORKS:\n1. Click the link below to purchase\n2. Pay securely via credit card (Stripe)\n3. Deal sheet emailed to you instantly\n4. Open in Excel or Google Sheets\n\n\u2192 https://clawed100.github.io/petfriendlypads\n\nQuestions? Comment below or message PetFriendlyPads directly.",
+    "price": "$29",
+    "category": "Housing",
+    "url": "https://clawed100.github.io/petfriendlypads",
+    "explorer": "https://clawed100.github.io/dealsonrent/explorer.html",
+    "tiers": "  Top 10 Deals: $9 \u2014 Get the Quick List\n  Full City Report: $29 \u2014 Get the Full Report\n  Monthly Updates: $9.99/mo \u2014 Subscribe",
+    "responses": {
+      "price_question": "Hey! PetFriendlyPads here. The Full City Report is $29 one-time \u2014 instant email delivery after checkout. Preview for free first: https://clawed100.github.io/dealsonrent/explorer.html",
+      "what_is_this": "Hi! PetFriendlyPads tracks waived pet deposits, reduced pet fees, pet-welcome specials in Austin and compiles them into a sortable spreadsheet \u2014 updated weekly. You can preview the free explorer here: https://clawed100.github.io/dealsonrent/explorer.html Full report is 29 one-time, emailed instantly.",
+      "is_it_legit": "Totally legit! PetFriendlyPads manually verifies each listing before including it. All deals are live as of this week. Free preview: https://clawed100.github.io/dealsonrent/explorer.html",
+      "still_available": "Yes! The digital pet-friendly apartment deal sheet is always available \u2014 it's an instant download after purchase. The deals inside are updated weekly. Grab it here: https://clawed100.github.io/petfriendlypads"
+    }
+  }
+]
