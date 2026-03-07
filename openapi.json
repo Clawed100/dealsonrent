@@ -1,0 +1,61 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "DealsOnRent API",
+    "description": "Free API for Austin apartment deals. Returns curated move-in specials, free months, reduced deposits, and other deals sourced from public listings.",
+    "version": "1.0.0",
+    "contact": {
+      "email": "support@dealsonrent.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://clawed100.github.io/dealsonrent",
+      "description": "Production"
+    }
+  ],
+  "paths": {
+    "/data/deals.json": {
+      "get": {
+        "operationId": "getDeals",
+        "summary": "Get all apartment deals (free, no auth required)",
+        "description": "Returns all curated apartment deals as JSON. Currently covers Austin, TX. Deals include move-in specials, free months, reduced deposits, waived fees, rate locks, and look-and-lease offers. Free to access, no API key needed.",
+        "responses": {
+          "200": {
+            "description": "Deals returned successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "version": { "type": "string" },
+                    "total_deals": { "type": "integer" },
+                    "cities": { "type": "array", "items": { "type": "string" } },
+                    "deals": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": { "type": "string" },
+                          "name": { "type": "string" },
+                          "address": { "type": "string" },
+                          "neighborhood": { "type": "string" },
+                          "rent_range": { "type": "string" },
+                          "deal_type": { "type": "string" },
+                          "deal_summary": { "type": "string" },
+                          "savings_range": { "type": "string" },
+                          "availability": { "type": "string" },
+                          "url": { "type": "string", "format": "uri" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

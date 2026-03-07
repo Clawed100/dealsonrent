@@ -1,0 +1,1969 @@
+{
+  "version": "2026-03-06",
+  "total_deals": 55,
+  "last_updated": "2026-03-06",
+  "cities": [
+    "austin"
+  ],
+  "deal_types": [
+    "move_in_special",
+    "reduced_deposit",
+    "free_months",
+    "rate_lock",
+    "waived_fees",
+    "look_and_lease"
+  ],
+  "deals": [
+    {
+      "id": "austin-001",
+      "address": "1500 Wells Branch Pkwy, Austin, TX 78728",
+      "neighborhood": "Wells Branch",
+      "city": "austin",
+      "rent_range": "$1,150 - $1,850",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$200 (reduced from $500)",
+      "lease_terms": [
+        "12 month",
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "parking",
+        "pet_friendly",
+        "washer_dryer"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/the-preserve-at-wells-branch-austin-tx/",
+      "notes": "Best deal in North Austin right now.",
+      "name": "The Preserve at Wells Branch",
+      "deal_summary": "Up to 8 weeks free on 12+ month lease",
+      "savings_range": "$2,300 - $3,700",
+      "details": "Best deal in North Austin right now."
+    },
+    {
+      "id": "austin-002",
+      "address": "401 S Congress Ave, Austin, TX 78704",
+      "neighborhood": "South Congress",
+      "city": "austin",
+      "rent_range": "$1,600 - $2,400",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$300",
+      "lease_terms": [
+        "13 month"
+      ],
+      "amenities": [
+        "pool",
+        "rooftop_deck",
+        "gym",
+        "concierge",
+        "bike_storage"
+      ],
+      "pet_policy": "Dogs & cats allowed, $35/mo pet rent, 2 pet max",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/the-quincy-on-congress-austin-tx/",
+      "notes": "Walk to SoCo shops and restaurants.",
+      "name": "The Quincy on Congress",
+      "deal_summary": "6 weeks free on 13-month lease",
+      "savings_range": "$2,400 - $3,600",
+      "details": "Walk to SoCo shops and restaurants."
+    },
+    {
+      "id": "austin-003",
+      "address": "1515 E Riverside Dr, Austin, TX 78741",
+      "neighborhood": "Riverside",
+      "city": "austin",
+      "rent_range": "$1,050 - $1,750",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "free_months",
+      "deposit": "$250",
+      "lease_terms": [
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "kayak_launch",
+        "dog_park",
+        "parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "zillow.com",
+      "url": "https://www.apartments.com/windsor-on-the-lake-austin-tx/",
+      "notes": "Waterfront living near downtown.",
+      "name": "Windsor on the Lake",
+      "deal_summary": "First 2 months free on 14-month lease",
+      "savings_range": "$2,100 - $3,500",
+      "details": "Waterfront living near downtown."
+    },
+    {
+      "id": "austin-004",
+      "address": "11501 Domain Dr, Austin, TX 78758",
+      "neighborhood": "Domain/North Burnet",
+      "city": "austin",
+      "rent_range": "$1,400 - $2,200",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$150 (reduced from $400)",
+      "lease_terms": [
+        "12 month",
+        "15 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "coworking_space",
+        "parking_garage",
+        "pet_friendly"
+      ],
+      "pet_policy": "Dogs & cats allowed, $30/mo pet rent, breed restrictions apply",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/broadstone-domain-austin-tx/",
+      "notes": "Steps from Domain shopping and dining.",
+      "name": "Broadstone Domain",
+      "deal_summary": "Up to $2,000 off move-in costs",
+      "savings_range": "$1,500 - $2,000",
+      "details": "Steps from Domain shopping and dining."
+    },
+    {
+      "id": "austin-005",
+      "address": "4600 Mueller Blvd, Austin, TX 78723",
+      "neighborhood": "Mueller",
+      "city": "austin",
+      "rent_range": "$1,300 - $2,100",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "reduced_deposit",
+      "deposit": "$0 with approved credit",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "dog_park",
+        "garden"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent, no breed restrictions",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/mueller-flats-austin-tx/",
+      "notes": "Family-friendly community near trails and parks.",
+      "name": "Mueller Flats",
+      "deal_summary": "Zero deposit with approved credit, $500 off first month",
+      "savings_range": "$800 - $1,200",
+      "details": "Family-friendly community near trails and parks."
+    },
+    {
+      "id": "austin-006",
+      "address": "301 West Ave, Austin, TX 78701",
+      "neighborhood": "Downtown",
+      "city": "austin",
+      "rent_range": "$2,100 - $3,800",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$500",
+      "lease_terms": [
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "sky_lounge",
+        "gym",
+        "concierge",
+        "valet_parking",
+        "coworking_space"
+      ],
+      "pet_policy": "Dogs & cats allowed, $50/mo pet rent, 2 pet max",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/the-independent-downtown-austin-tx/",
+      "notes": "Luxury high-rise with Lady Bird Lake views.",
+      "name": "The Independent Downtown",
+      "deal_summary": "Up to 10 weeks free on 14-month lease",
+      "savings_range": "$3,200 - $4,000",
+      "details": "Luxury high-rise with Lady Bird Lake views."
+    },
+    {
+      "id": "austin-007",
+      "address": "2101 E 6th St, Austin, TX 78702",
+      "neighborhood": "East Austin",
+      "city": "austin",
+      "rent_range": "$1,200 - $1,900",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "waived_fees",
+      "deposit": "$300",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "bike_storage",
+        "coworking_space",
+        "pet_friendly"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "zillow.com",
+      "url": "https://www.apartments.com/eastside-station-austin-tx/",
+      "notes": "Walk to East 6th bars and restaurants.",
+      "name": "Eastside Station",
+      "deal_summary": "Waived application fee + admin fee ($350 savings)",
+      "savings_range": "$350 - $500",
+      "details": "Walk to East 6th bars and restaurants."
+    },
+    {
+      "id": "austin-008",
+      "address": "3200 Barton Creek Blvd, Austin, TX 78735",
+      "neighborhood": "Barton Creek",
+      "city": "austin",
+      "rent_range": "$1,800 - $2,800",
+      "unit_types": [
+        "2br",
+        "3br"
+      ],
+      "deal_type": "rate_lock",
+      "deposit": "$400",
+      "lease_terms": [
+        "12 month",
+        "18 month"
+      ],
+      "amenities": [
+        "pool",
+        "tennis_court",
+        "gym",
+        "hiking_trails",
+        "parking",
+        "washer_dryer"
+      ],
+      "pet_policy": "Dogs & cats allowed, $30/mo pet rent, weight limit 75 lbs",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/barton-creek-villas-austin-tx/",
+      "notes": "Hill Country views, access to Barton Creek Greenbelt.",
+      "name": "Barton Creek Villas",
+      "deal_summary": "Lock in current rate for 18 months, no increase at renewal",
+      "savings_range": "$1,200 - $2,400",
+      "details": "Hill Country views, access to Barton Creek Greenbelt."
+    },
+    {
+      "id": "austin-009",
+      "address": "1800 Barton Springs Rd, Austin, TX 78704",
+      "neighborhood": "Zilker",
+      "city": "austin",
+      "rent_range": "$1,500 - $2,500",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$350",
+      "lease_terms": [
+        "12 month",
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "bike_storage",
+        "dog_park",
+        "grilling_stations"
+      ],
+      "pet_policy": "Dogs & cats allowed, $35/mo pet rent",
+      "availability": "limited",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/the-grove-at-zilker-austin-tx/",
+      "notes": "Walk to Zilker Park and Barton Springs.",
+      "name": "The Grove at Zilker",
+      "deal_summary": "Up to 6 weeks free + $500 gift card on move-in",
+      "savings_range": "$2,700 - $4,000",
+      "details": "Walk to Zilker Park and Barton Springs."
+    },
+    {
+      "id": "austin-010",
+      "address": "4300 Speedway, Austin, TX 78751",
+      "neighborhood": "Hyde Park",
+      "city": "austin",
+      "rent_range": "$1,000 - $1,600",
+      "unit_types": [
+        "studio",
+        "1br"
+      ],
+      "deal_type": "look_and_lease",
+      "deposit": "$250",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "laundry_room",
+        "parking",
+        "courtyard",
+        "pet_friendly"
+      ],
+      "pet_policy": "Cats allowed, dogs under 30 lbs, $20/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "zillow.com",
+      "url": "https://www.apartments.com/hyde-park-terrace-austin-tx/",
+      "notes": "Charming community in historic Hyde Park.",
+      "name": "Hyde Park Terrace",
+      "deal_summary": "Sign same day as tour, get $750 off first month",
+      "savings_range": "$750",
+      "details": "Charming community in historic Hyde Park."
+    },
+    {
+      "id": "austin-011",
+      "address": "2400 Nueces St, Austin, TX 78705",
+      "neighborhood": "West Campus",
+      "city": "austin",
+      "rent_range": "$900 - $1,400",
+      "unit_types": [
+        "studio",
+        "1br"
+      ],
+      "deal_type": "free_months",
+      "deposit": "$200",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "study_lounge",
+        "bike_storage",
+        "parking"
+      ],
+      "pet_policy": "Cats only, $20/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/gables-west-campus-austin-tx/",
+      "notes": "Walking distance to UT campus.",
+      "name": "Gables West Campus",
+      "deal_summary": "First month free on 12-month lease",
+      "savings_range": "$900 - $1,400",
+      "details": "Walking distance to UT campus."
+    },
+    {
+      "id": "austin-012",
+      "address": "11200 Lakeline Blvd, Austin, TX 78717",
+      "neighborhood": "Lakeline",
+      "city": "austin",
+      "rent_range": "$1,100 - $1,700",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$250",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "dog_park",
+        "washer_dryer",
+        "parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/lakeline-oaks-austin-tx/",
+      "notes": "Near Lakeline Mall, easy access to 183 and Mopac.",
+      "name": "Lakeline Oaks",
+      "deal_summary": "4 weeks free + waived app fee on select units",
+      "savings_range": "$1,100 - $1,700",
+      "details": "Near Lakeline Mall, easy access to 183 and Mopac."
+    },
+    {
+      "id": "austin-013",
+      "address": "500 Louis Henna Blvd, Round Rock, TX 78664",
+      "neighborhood": "Round Rock",
+      "city": "austin",
+      "rent_range": "$1,000 - $1,600",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$200",
+      "lease_terms": [
+        "12 month",
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "basketball_court",
+        "washer_dryer",
+        "parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent, no breed restrictions",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/round-rock-crossing-round-rock-tx/",
+      "notes": "Family-friendly, near Round Rock Premium Outlets.",
+      "name": "Round Rock Crossing",
+      "deal_summary": "Up to $1,500 off move-in on select units",
+      "savings_range": "$1,000 - $1,500",
+      "details": "Family-friendly, near Round Rock Premium Outlets."
+    },
+    {
+      "id": "austin-014",
+      "address": "901 E Whitestone Blvd, Cedar Park, TX 78613",
+      "neighborhood": "Cedar Park",
+      "city": "austin",
+      "rent_range": "$1,100 - $1,800",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "free_months",
+      "deposit": "$300",
+      "lease_terms": [
+        "13 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "dog_park",
+        "playground",
+        "washer_dryer",
+        "garage_parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/cedar-park-place-cedar-park-tx/",
+      "notes": "Great schools nearby, quick commute to Domain.",
+      "name": "Cedar Park Place",
+      "deal_summary": "Last month free on 13-month lease",
+      "savings_range": "$1,100 - $1,800",
+      "details": "Great schools nearby, quick commute to Domain."
+    },
+    {
+      "id": "austin-015",
+      "address": "15400 FM 1825, Pflugerville, TX 78660",
+      "neighborhood": "Pflugerville",
+      "city": "austin",
+      "rent_range": "$1,050 - $1,650",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "reduced_deposit",
+      "deposit": "$99 with approved credit",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "dog_park",
+        "washer_dryer",
+        "parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "zillow.com",
+      "url": "https://www.apartments.com/the-trails-at-pflugerville-pflugerville-tx/",
+      "notes": "Affordable living near Stone Hill Town Center.",
+      "name": "The Trails at Pflugerville",
+      "deal_summary": "$99 deposit with approved credit (normally $400)",
+      "savings_range": "$300 - $500",
+      "details": "Affordable living near Stone Hill Town Center."
+    },
+    {
+      "id": "austin-016",
+      "address": "8900 Anderson Mill Rd, Austin, TX 78729",
+      "neighborhood": "Anderson Mill",
+      "city": "austin",
+      "rent_range": "$1,050 - $1,550",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$200",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "tennis_court",
+        "washer_dryer",
+        "parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent, 2 pet max",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/anderson-mill-retreat-austin-tx/",
+      "notes": "Quiet neighborhood, close to 183 and tech corridor.",
+      "name": "Anderson Mill Retreat",
+      "deal_summary": "6 weeks free on 12-month lease, move-in by March 31",
+      "savings_range": "$1,575 - $2,325",
+      "details": "Quiet neighborhood, close to 183 and tech corridor."
+    },
+    {
+      "id": "austin-017",
+      "address": "9500 Great Hills Trail, Austin, TX 78759",
+      "neighborhood": "Great Hills",
+      "city": "austin",
+      "rent_range": "$1,300 - $2,000",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "waived_fees",
+      "deposit": "$350",
+      "lease_terms": [
+        "12 month",
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "hot_tub",
+        "coworking_space",
+        "parking_garage",
+        "washer_dryer"
+      ],
+      "pet_policy": "Dogs & cats allowed, $30/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/great-hills-living-austin-tx/",
+      "notes": "Near Arboretum shopping, top-rated schools.",
+      "name": "Great Hills Living",
+      "deal_summary": "Waived application + admin + amenity fees ($600 total savings)",
+      "savings_range": "$600",
+      "details": "Near Arboretum shopping, top-rated schools."
+    },
+    {
+      "id": "austin-018",
+      "address": "2600 S Lamar Blvd, Austin, TX 78704",
+      "neighborhood": "South Austin",
+      "city": "austin",
+      "rent_range": "$1,300 - $2,100",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$300",
+      "lease_terms": [
+        "13 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "rooftop_deck",
+        "bike_storage",
+        "coworking_space"
+      ],
+      "pet_policy": "Dogs & cats allowed, $35/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/south-lamar-lofts-austin-tx/",
+      "notes": "Trendy SoLa neighborhood, near Alamo Drafthouse.",
+      "name": "South Lamar Lofts",
+      "deal_summary": "Up to 8 weeks free + $300 look-and-lease bonus",
+      "savings_range": "$2,900 - $3,800",
+      "details": "Trendy SoLa neighborhood, near Alamo Drafthouse."
+    },
+    {
+      "id": "austin-019",
+      "address": "7100 W Hwy 71, Austin, TX 78735",
+      "neighborhood": "Oak Hill",
+      "city": "austin",
+      "rent_range": "$1,100 - $1,700",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "rate_lock",
+      "deposit": "$300",
+      "lease_terms": [
+        "12 month",
+        "24 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "dog_park",
+        "washer_dryer",
+        "covered_parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "zillow.com",
+      "url": "https://www.apartments.com/oak-hill-gardens-austin-tx/",
+      "notes": "Spacious units with Hill Country feel.",
+      "name": "Oak Hill Gardens",
+      "deal_summary": "Rate locked for 24 months, guaranteed no increase",
+      "savings_range": "$1,500 - $2,800",
+      "details": "Spacious units with Hill Country feel."
+    },
+    {
+      "id": "austin-020",
+      "address": "3100 Esperanza Crossing, Austin, TX 78758",
+      "neighborhood": "Domain/North Burnet",
+      "city": "austin",
+      "rent_range": "$1,600 - $2,600",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$400",
+      "lease_terms": [
+        "12 month",
+        "15 month"
+      ],
+      "amenities": [
+        "pool",
+        "sky_lounge",
+        "gym",
+        "coworking_space",
+        "valet_parking",
+        "concierge"
+      ],
+      "pet_policy": "Dogs & cats allowed, $40/mo pet rent, 2 pet max, breed restrictions",
+      "availability": "limited",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/domain-tower-austin-tx/",
+      "notes": "Luxury living at the Domain, walk to shops.",
+      "name": "Domain Tower",
+      "deal_summary": "Up to $3,000 off total move-in costs",
+      "savings_range": "$2,000 - $3,000",
+      "details": "Luxury living at the Domain, walk to shops."
+    },
+    {
+      "id": "austin-021",
+      "address": "70 Rainey St, Austin, TX 78701",
+      "neighborhood": "Downtown",
+      "city": "austin",
+      "rent_range": "$1,800 - $3,200",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "free_months",
+      "deposit": "$500",
+      "lease_terms": [
+        "15 month"
+      ],
+      "amenities": [
+        "pool",
+        "rooftop_deck",
+        "gym",
+        "concierge",
+        "parking_garage",
+        "dog_park"
+      ],
+      "pet_policy": "Dogs & cats allowed, $50/mo pet rent, 2 pet max",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/rainey-street-residences-austin-tx/",
+      "notes": "Heart of Rainey Street district nightlife.",
+      "name": "Rainey Street Residences",
+      "deal_summary": "2 months free on 15-month lease",
+      "savings_range": "$3,600 - $4,000",
+      "details": "Heart of Rainey Street district nightlife."
+    },
+    {
+      "id": "austin-022",
+      "address": "1800 E Cesar Chavez St, Austin, TX 78702",
+      "neighborhood": "East Austin",
+      "city": "austin",
+      "rent_range": "$1,100 - $1,800",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "look_and_lease",
+      "deposit": "$250",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "community_garden",
+        "bike_storage",
+        "pet_friendly"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/east-side-commons-austin-tx/",
+      "notes": "Vibrant East Austin arts scene at your door.",
+      "name": "East Side Commons",
+      "deal_summary": "Sign within 48 hours of tour, get $1,000 off first month",
+      "savings_range": "$1,000",
+      "details": "Vibrant East Austin arts scene at your door."
+    },
+    {
+      "id": "austin-023",
+      "address": "2200 Wells Branch Pkwy, Austin, TX 78728",
+      "neighborhood": "Wells Branch",
+      "city": "austin",
+      "rent_range": "$1,000 - $1,500",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "reduced_deposit",
+      "deposit": "$150",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "washer_dryer",
+        "parking",
+        "dog_park"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "zillow.com",
+      "url": "https://www.apartments.com/wells-branch-commons-austin-tx/",
+      "notes": "Excellent value near Wells Branch trail system.",
+      "name": "Wells Branch Commons",
+      "deal_summary": "$150 reduced deposit (normally $500) + waived app fee",
+      "savings_range": "$500 - $700",
+      "details": "Excellent value near Wells Branch trail system."
+    },
+    {
+      "id": "austin-024",
+      "address": "4200 Berkman Dr, Austin, TX 78723",
+      "neighborhood": "Mueller",
+      "city": "austin",
+      "rent_range": "$1,400 - $2,200",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$300",
+      "lease_terms": [
+        "12 month",
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "rooftop_deck",
+        "dog_park",
+        "bike_storage",
+        "coworking_space"
+      ],
+      "pet_policy": "Dogs & cats allowed, $30/mo pet rent, no breed restrictions",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/the-monarch-at-mueller-austin-tx/",
+      "notes": "Walk to Mueller farmers market and Thinkery.",
+      "name": "The Monarch at Mueller",
+      "deal_summary": "Up to 6 weeks free + $250 gift card",
+      "savings_range": "$2,350 - $3,550",
+      "details": "Walk to Mueller farmers market and Thinkery."
+    },
+    {
+      "id": "austin-025",
+      "address": "1300 Grand Avenue Pkwy, Pflugerville, TX 78660",
+      "neighborhood": "Pflugerville",
+      "city": "austin",
+      "rent_range": "$950 - $1,500",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$99 with approved credit",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "basketball_court",
+        "washer_dryer",
+        "parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent, no breed restrictions",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/pflugerville-station-pflugerville-tx/",
+      "notes": "Most affordable in the Austin metro area.",
+      "name": "Pflugerville Station",
+      "deal_summary": "4 weeks free + $99 deposit on approved credit",
+      "savings_range": "$950 - $1,500",
+      "details": "Most affordable in the Austin metro area."
+    },
+    {
+      "id": "austin-026",
+      "address": "4700 S Congress Ave, Austin, TX 78745",
+      "neighborhood": "South Congress",
+      "city": "austin",
+      "rent_range": "$1,200 - $1,900",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "waived_fees",
+      "deposit": "$300",
+      "lease_terms": [
+        "12 month",
+        "13 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "grilling_stations",
+        "dog_park",
+        "parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/congress-park-apartments-austin-tx/",
+      "notes": "On the SoCo corridor, close to food trucks.",
+      "name": "Congress Park Apartments",
+      "deal_summary": "Waived application, admin, and amenity fees ($500 total)",
+      "savings_range": "$500",
+      "details": "On the SoCo corridor, close to food trucks."
+    },
+    {
+      "id": "austin-027",
+      "address": "2400 Wickersham Ln, Austin, TX 78741",
+      "neighborhood": "Riverside",
+      "city": "austin",
+      "rent_range": "$950 - $1,450",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "free_months",
+      "deposit": "$200",
+      "lease_terms": [
+        "13 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "laundry_room",
+        "parking",
+        "pet_friendly"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "zillow.com",
+      "url": "https://www.apartments.com/riverside-place-austin-tx/",
+      "notes": "Budget-friendly Riverside option near Oracle campus.",
+      "name": "Riverside Place",
+      "deal_summary": "6 weeks free on 13-month lease",
+      "savings_range": "$1,425 - $2,175",
+      "details": "Budget-friendly Riverside option near Oracle campus."
+    },
+    {
+      "id": "austin-028",
+      "address": "10100 Jollyville Rd, Austin, TX 78759",
+      "neighborhood": "Great Hills",
+      "city": "austin",
+      "rent_range": "$1,400 - $2,200",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$350",
+      "lease_terms": [
+        "12 month",
+        "15 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "tennis_court",
+        "hot_tub",
+        "washer_dryer",
+        "covered_parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $30/mo pet rent, weight limit 50 lbs",
+      "availability": "limited",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/the-overlook-at-great-hills-austin-tx/",
+      "notes": "Upscale NW Austin living near tech employers.",
+      "name": "The Overlook at Great Hills",
+      "deal_summary": "Up to $2,500 off move-in + free parking for 6 months",
+      "savings_range": "$2,500 - $3,200",
+      "details": "Upscale NW Austin living near tech employers."
+    },
+    {
+      "id": "austin-029",
+      "address": "1400 E New Hope Dr, Cedar Park, TX 78613",
+      "neighborhood": "Cedar Park",
+      "city": "austin",
+      "rent_range": "$1,200 - $1,900",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "reduced_deposit",
+      "deposit": "$149",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "dog_park",
+        "washer_dryer",
+        "garage_parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent, no breed restrictions",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/cedar-park-crossings-cedar-park-tx/",
+      "notes": "Suburban feel with quick access to 183A toll.",
+      "name": "Cedar Park Crossings",
+      "deal_summary": "$149 deposit for all applicants (normally $500)",
+      "savings_range": "$350 - $500",
+      "details": "Suburban feel with quick access to 183A toll."
+    },
+    {
+      "id": "austin-030",
+      "address": "2100 S Lamar Blvd, Austin, TX 78704",
+      "neighborhood": "Zilker",
+      "city": "austin",
+      "rent_range": "$1,600 - $2,400",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "rate_lock",
+      "deposit": "$400",
+      "lease_terms": [
+        "12 month",
+        "18 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "rooftop_deck",
+        "bike_storage",
+        "dog_park",
+        "coworking_space"
+      ],
+      "pet_policy": "Dogs & cats allowed, $35/mo pet rent",
+      "availability": "limited",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/zilker-park-west-austin-tx/",
+      "notes": "Premium location near Zilker and Lady Bird Lake.",
+      "name": "Zilker Park West",
+      "deal_summary": "18-month rate lock, no increase at renewal",
+      "savings_range": "$1,600 - $2,400",
+      "details": "Premium location near Zilker and Lady Bird Lake."
+    },
+    {
+      "id": "austin-031",
+      "address": "505 West 7th St, Austin, TX 78701",
+      "neighborhood": "Downtown",
+      "city": "austin",
+      "rent_range": "$1,900 - $3,500",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$450",
+      "lease_terms": [
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "sky_lounge",
+        "gym",
+        "concierge",
+        "parking_garage",
+        "pet_spa"
+      ],
+      "pet_policy": "Dogs & cats allowed, $45/mo pet rent, 2 pet max",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/the-texan-downtown-austin-tx/",
+      "notes": "Downtown luxury near Whole Foods flagship.",
+      "name": "The Texan Downtown",
+      "deal_summary": "8 weeks free on 14-month lease + waived admin fee",
+      "savings_range": "$3,200 - $3,800",
+      "details": "Downtown luxury near Whole Foods flagship."
+    },
+    {
+      "id": "austin-032",
+      "address": "2800 E Martin Luther King Jr Blvd, Austin, TX 78702",
+      "neighborhood": "East Austin",
+      "city": "austin",
+      "rent_range": "$1,050 - $1,700",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "reduced_deposit",
+      "deposit": "$0 - $200",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "community_garden",
+        "coworking_space",
+        "pet_friendly",
+        "bike_storage"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "zillow.com",
+      "url": "https://www.apartments.com/eastwood-at-east-austin-austin-tx/",
+      "notes": "Up-and-coming East Austin, near new development.",
+      "name": "Eastwood at East Austin",
+      "deal_summary": "$0 deposit with approved credit, $200 for all others",
+      "savings_range": "$400 - $600",
+      "details": "Up-and-coming East Austin, near new development."
+    },
+    {
+      "id": "austin-033",
+      "address": "2300 Gattis School Rd, Round Rock, TX 78664",
+      "neighborhood": "Round Rock",
+      "city": "austin",
+      "rent_range": "$1,050 - $1,800",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "free_months",
+      "deposit": "$250",
+      "lease_terms": [
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "basketball_court",
+        "dog_park",
+        "washer_dryer"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent, no breed restrictions",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/round-rock-ranch-round-rock-tx/",
+      "notes": "Top-rated Round Rock ISD schools nearby.",
+      "name": "Round Rock Ranch",
+      "deal_summary": "Last 2 months free on 14-month lease",
+      "savings_range": "$2,100 - $3,600",
+      "details": "Top-rated Round Rock ISD schools nearby."
+    },
+    {
+      "id": "austin-034",
+      "address": "4500 S 1st St, Austin, TX 78745",
+      "neighborhood": "South Austin",
+      "city": "austin",
+      "rent_range": "$1,100 - $1,600",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "waived_fees",
+      "deposit": "$250",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "courtyard",
+        "laundry_room",
+        "parking",
+        "pet_friendly"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent, no weight limit",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/south-austin-bungalows-austin-tx/",
+      "notes": "Quirky South Austin vibe, near food trailers.",
+      "name": "South Austin Bungalows",
+      "deal_summary": "Waived app fee + first month's pet rent free",
+      "savings_range": "$500 - $700",
+      "details": "Quirky South Austin vibe, near food trailers."
+    },
+    {
+      "id": "austin-035",
+      "address": "12800 Hymeadow Dr, Austin, TX 78750",
+      "neighborhood": "Lakeline",
+      "city": "austin",
+      "rent_range": "$1,150 - $1,800",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$300",
+      "lease_terms": [
+        "13 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "hot_tub",
+        "dog_park",
+        "washer_dryer",
+        "covered_parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/lakeline-station-austin-tx/",
+      "notes": "Commuter-friendly, near 183 and MetroRail.",
+      "name": "Lakeline Station",
+      "deal_summary": "Up to $2,000 concession on 13-month lease",
+      "savings_range": "$1,500 - $2,000",
+      "details": "Commuter-friendly, near 183 and MetroRail."
+    },
+    {
+      "id": "austin-036",
+      "address": "10900 Stonelake Blvd, Austin, TX 78759",
+      "neighborhood": "Domain/North Burnet",
+      "city": "austin",
+      "rent_range": "$1,350 - $2,100",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "look_and_lease",
+      "deposit": "$300",
+      "lease_terms": [
+        "12 month",
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "coworking_space",
+        "rooftop_deck",
+        "bike_storage",
+        "parking_garage"
+      ],
+      "pet_policy": "Dogs & cats allowed, $30/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/north-burnet-flats-austin-tx/",
+      "notes": "Tech corridor location, near Apple and IBM.",
+      "name": "North Burnet Flats",
+      "deal_summary": "Sign within 72 hours of tour, get $1,200 off move-in",
+      "savings_range": "$1,200",
+      "details": "Tech corridor location, near Apple and IBM."
+    },
+    {
+      "id": "austin-037",
+      "address": "4100 Avenue G, Austin, TX 78751",
+      "neighborhood": "Hyde Park",
+      "city": "austin",
+      "rent_range": "$1,100 - $1,700",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "free_months",
+      "deposit": "$300",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "courtyard",
+        "laundry_room",
+        "parking",
+        "bike_storage",
+        "pet_friendly"
+      ],
+      "pet_policy": "Dogs under 40 lbs & cats allowed, $20/mo pet rent",
+      "availability": "waitlist",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "zillow.com",
+      "url": "https://www.apartments.com/hyde-park-brownstones-austin-tx/",
+      "notes": "Boutique community in charming Hyde Park.",
+      "name": "Hyde Park Brownstones",
+      "deal_summary": "First month free on 12-month lease",
+      "savings_range": "$1,100 - $1,700",
+      "details": "Boutique community in charming Hyde Park."
+    },
+    {
+      "id": "austin-038",
+      "address": "2600 Rio Grande St, Austin, TX 78705",
+      "neighborhood": "West Campus",
+      "city": "austin",
+      "rent_range": "$800 - $1,300",
+      "unit_types": [
+        "studio",
+        "1br"
+      ],
+      "deal_type": "reduced_deposit",
+      "deposit": "$100",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "study_lounge",
+        "parking_garage",
+        "laundry_room"
+      ],
+      "pet_policy": "Cats only, $15/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/west-campus-tower-austin-tx/",
+      "notes": "Student-friendly pricing, walk to campus.",
+      "name": "West Campus Tower",
+      "deal_summary": "$100 deposit (normally $400) + waived app fee",
+      "savings_range": "$500 - $600",
+      "details": "Student-friendly pricing, walk to campus."
+    },
+    {
+      "id": "austin-039",
+      "address": "9200 Anderson Mill Rd, Austin, TX 78729",
+      "neighborhood": "Anderson Mill",
+      "city": "austin",
+      "rent_range": "$1,000 - $1,600",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "waived_fees",
+      "deposit": "$250",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "dog_park",
+        "washer_dryer",
+        "parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent, no breed restrictions",
+      "availability": "limited",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/anderson-mill-gardens-austin-tx/",
+      "notes": "Great value in NW Austin for families.",
+      "name": "Anderson Mill Gardens",
+      "deal_summary": "Waived application, admin, pet deposit ($650 total savings)",
+      "savings_range": "$650",
+      "details": "Great value in NW Austin for families."
+    },
+    {
+      "id": "austin-040",
+      "address": "3500 S Capital of Texas Hwy, Austin, TX 78735",
+      "neighborhood": "Barton Creek",
+      "city": "austin",
+      "rent_range": "$1,900 - $2,800",
+      "unit_types": [
+        "2br",
+        "3br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$400",
+      "lease_terms": [
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "tennis_court",
+        "gym",
+        "hiking_trails",
+        "hot_tub",
+        "washer_dryer",
+        "garage_parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $35/mo pet rent, weight limit 80 lbs",
+      "availability": "limited",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/barton-creek-summit-austin-tx/",
+      "notes": "Premium hill country estate living.",
+      "name": "Barton Creek Summit",
+      "deal_summary": "8 weeks free on 14-month lease + waived move-in fees",
+      "savings_range": "$3,200 - $4,000",
+      "details": "Premium hill country estate living."
+    },
+    {
+      "id": "austin-041",
+      "address": "200 Congress Ave, Austin, TX 78701",
+      "neighborhood": "Downtown",
+      "city": "austin",
+      "rent_range": "$2,200 - $3,600",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "free_months",
+      "deposit": "$500",
+      "lease_terms": [
+        "15 month"
+      ],
+      "amenities": [
+        "pool",
+        "sky_lounge",
+        "gym",
+        "concierge",
+        "valet_parking",
+        "wine_locker"
+      ],
+      "pet_policy": "Dogs & cats allowed, $50/mo pet rent, 2 pet max, breed restrictions",
+      "availability": "waitlist",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/downtown-austin-heights-austin-tx/",
+      "notes": "Congress Ave views, luxury downtown living.",
+      "name": "Downtown Austin Heights",
+      "deal_summary": "First and last month free on 15-month lease",
+      "savings_range": "$3,600 - $4,000",
+      "details": "Congress Ave views, luxury downtown living."
+    },
+    {
+      "id": "austin-042",
+      "address": "1200 Chicon St, Austin, TX 78702",
+      "neighborhood": "East Austin",
+      "city": "austin",
+      "rent_range": "$1,150 - $1,850",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$250",
+      "lease_terms": [
+        "13 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "bike_storage",
+        "community_garden",
+        "coworking_space",
+        "pet_friendly"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/east-side-village-austin-tx/",
+      "notes": "Walkable East Austin, near food and music venues.",
+      "name": "East Side Village",
+      "deal_summary": "6 weeks free + $500 off move-in costs",
+      "savings_range": "$2,225 - $3,275",
+      "details": "Walkable East Austin, near food and music venues."
+    },
+    {
+      "id": "austin-043",
+      "address": "1900 Montopolis Dr, Austin, TX 78741",
+      "neighborhood": "Riverside",
+      "city": "austin",
+      "rent_range": "$900 - $1,400",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "reduced_deposit",
+      "deposit": "$99 with approved credit",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "laundry_room",
+        "parking",
+        "pet_friendly"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "zillow.com",
+      "url": "https://www.apartments.com/riverside-terrace-austin-tx/",
+      "notes": "Lowest move-in costs in central Austin.",
+      "name": "Riverside Terrace",
+      "deal_summary": "$99 total move-in on approved credit",
+      "savings_range": "$500 - $800",
+      "details": "Lowest move-in costs in central Austin."
+    },
+    {
+      "id": "austin-044",
+      "address": "2001 Kelly Ln, Pflugerville, TX 78660",
+      "neighborhood": "Pflugerville",
+      "city": "austin",
+      "rent_range": "$1,100 - $1,800",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "rate_lock",
+      "deposit": "$300",
+      "lease_terms": [
+        "12 month",
+        "24 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "dog_park",
+        "washer_dryer",
+        "covered_parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent, no breed restrictions",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/pflugerville-heights-pflugerville-tx/",
+      "notes": "Protection against rising rents in fast-growing Pflugerville.",
+      "name": "Pflugerville Heights",
+      "deal_summary": "Lock in current rate for 24 months, no annual increase",
+      "savings_range": "$1,800 - $2,800",
+      "details": "Protection against rising rents in fast-growing Pflugerville."
+    },
+    {
+      "id": "austin-045",
+      "address": "3800 S Congress Ave, Austin, TX 78704",
+      "neighborhood": "South Congress",
+      "city": "austin",
+      "rent_range": "$950 - $1,200",
+      "unit_types": [
+        "studio"
+      ],
+      "deal_type": "look_and_lease",
+      "deposit": "$200",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "rooftop_deck",
+        "bike_storage",
+        "laundry_room",
+        "courtyard"
+      ],
+      "pet_policy": "Cats only, $15/mo pet rent",
+      "availability": "waitlist",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/south-congress-studios-austin-tx/",
+      "notes": "Compact studio living on the SoCo strip.",
+      "name": "South Congress Studios",
+      "deal_summary": "Sign same day as tour, get $600 off first month",
+      "savings_range": "$600",
+      "details": "Compact studio living on the SoCo strip."
+    },
+    {
+      "id": "austin-046",
+      "address": "7500 W William Cannon Dr, Austin, TX 78735",
+      "neighborhood": "Oak Hill",
+      "city": "austin",
+      "rent_range": "$1,200 - $1,900",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "waived_fees",
+      "deposit": "$300",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "washer_dryer",
+        "covered_parking",
+        "pet_friendly"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/oak-hill-terraces-austin-tx/",
+      "notes": "Quiet SW Austin, easy access to Y at Oak Hill.",
+      "name": "Oak Hill Terraces",
+      "deal_summary": "Waived application fee + waived first month's parking ($400 savings)",
+      "savings_range": "$400",
+      "details": "Quiet SW Austin, easy access to Y at Oak Hill."
+    },
+    {
+      "id": "austin-047",
+      "address": "1800 S Mays St, Round Rock, TX 78664",
+      "neighborhood": "Round Rock",
+      "city": "austin",
+      "rent_range": "$1,150 - $1,750",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$200",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "basketball_court",
+        "dog_park",
+        "washer_dryer",
+        "parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/round-rock-reserve-round-rock-tx/",
+      "notes": "Near downtown Round Rock entertainment.",
+      "name": "Round Rock Reserve",
+      "deal_summary": "4 weeks free + $250 gift card on move-in",
+      "savings_range": "$1,400 - $2,000",
+      "details": "Near downtown Round Rock entertainment."
+    },
+    {
+      "id": "austin-048",
+      "address": "8500 N Lamar Blvd, Austin, TX 78753",
+      "neighborhood": "North Austin",
+      "city": "austin",
+      "rent_range": "$1,000 - $1,500",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "free_months",
+      "deposit": "$250",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "dog_park",
+        "washer_dryer",
+        "parking",
+        "laundry_room"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent",
+      "availability": "waitlist",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "zillow.com",
+      "url": "https://www.apartments.com/north-austin-gateway-austin-tx/",
+      "notes": "Affordable North Austin, near H-Mart and 99 Ranch.",
+      "name": "North Austin Gateway",
+      "deal_summary": "First month free on 12-month lease",
+      "savings_range": "$1,000 - $1,500",
+      "details": "Affordable North Austin, near H-Mart and 99 Ranch."
+    },
+    {
+      "id": "austin-049",
+      "address": "4400 Mueller Blvd, Austin, TX 78723",
+      "neighborhood": "Mueller",
+      "city": "austin",
+      "rent_range": "$1,500 - $2,300",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "rate_lock",
+      "deposit": "$350",
+      "lease_terms": [
+        "12 month",
+        "18 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "rooftop_deck",
+        "dog_park",
+        "coworking_space",
+        "bike_storage"
+      ],
+      "pet_policy": "Dogs & cats allowed, $30/mo pet rent, no breed restrictions",
+      "availability": "limited",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/mueller-town-center-living-austin-tx/",
+      "notes": "Premium Mueller location near retail and dining.",
+      "name": "Mueller Town Center Living",
+      "deal_summary": "Lock in rate for 18 months, plus $500 off first month",
+      "savings_range": "$1,800 - $2,500",
+      "details": "Premium Mueller location near retail and dining."
+    },
+    {
+      "id": "austin-050",
+      "address": "1100 S Lamar Blvd, Austin, TX 78704",
+      "neighborhood": "South Austin",
+      "city": "austin",
+      "rent_range": "$1,400 - $2,300",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$350",
+      "lease_terms": [
+        "13 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "rooftop_deck",
+        "bike_storage",
+        "coworking_space",
+        "parking_garage"
+      ],
+      "pet_policy": "Dogs & cats allowed, $35/mo pet rent, 2 pet max",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/lamar-union-apartments-austin-tx/",
+      "notes": "Adjacent to Lamar Union shopping and restaurants.",
+      "name": "Lamar Union Apartments",
+      "deal_summary": "Up to 6 weeks free + waived admin fee",
+      "savings_range": "$2,100 - $3,450",
+      "details": "Adjacent to Lamar Union shopping and restaurants."
+    },
+    {
+      "id": "austin-051",
+      "address": "3000 Barton Skyway, Austin, TX 78746",
+      "neighborhood": "Barton Creek",
+      "city": "austin",
+      "rent_range": "$1,700 - $2,600",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "reduced_deposit",
+      "deposit": "$199",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "hiking_trails",
+        "hot_tub",
+        "washer_dryer",
+        "garage_parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $35/mo pet rent, weight limit 60 lbs",
+      "availability": "waitlist",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/creekside-at-barton-creek-austin-tx/",
+      "notes": "Direct access to Barton Creek Greenbelt trails.",
+      "name": "Creekside at Barton Creek",
+      "deal_summary": "$199 deposit for all credit tiers (normally $600)",
+      "savings_range": "$400 - $600",
+      "details": "Direct access to Barton Creek Greenbelt trails."
+    },
+    {
+      "id": "austin-052",
+      "address": "200 Buttercup Creek Blvd, Cedar Park, TX 78613",
+      "neighborhood": "Cedar Park",
+      "city": "austin",
+      "rent_range": "$1,050 - $1,700",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "waived_fees",
+      "deposit": "$250",
+      "lease_terms": [
+        "12 month",
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "playground",
+        "dog_park",
+        "washer_dryer",
+        "parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent",
+      "availability": "available",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/cedar-park-town-square-cedar-park-tx/",
+      "notes": "Walk to Cedar Park Town Center shops.",
+      "name": "Cedar Park Town Square",
+      "deal_summary": "Waived application + admin + trash valet fees ($550 total)",
+      "savings_range": "$550",
+      "details": "Walk to Cedar Park Town Center shops."
+    },
+    {
+      "id": "austin-053",
+      "address": "11800 Rock Rose Ave, Austin, TX 78758",
+      "neighborhood": "Domain/North Burnet",
+      "city": "austin",
+      "rent_range": "$1,500 - $2,400",
+      "unit_types": [
+        "studio",
+        "1br",
+        "2br"
+      ],
+      "deal_type": "free_months",
+      "deposit": "$400",
+      "lease_terms": [
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "coworking_space",
+        "rooftop_deck",
+        "concierge",
+        "pet_spa"
+      ],
+      "pet_policy": "Dogs & cats allowed, $40/mo pet rent, breed restrictions apply",
+      "availability": "coming_soon",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/domain-northside-lofts-austin-tx/",
+      "notes": "Coming soon - pre-leasing for summer move-ins.",
+      "name": "Domain Northside Lofts",
+      "deal_summary": "6 weeks free on 14-month lease",
+      "savings_range": "$2,250 - $3,600",
+      "details": "Coming soon - pre-leasing for summer move-ins."
+    },
+    {
+      "id": "austin-054",
+      "address": "3300 S Lamar Blvd, Austin, TX 78704",
+      "neighborhood": "South Austin",
+      "city": "austin",
+      "rent_range": "$1,250 - $1,800",
+      "unit_types": [
+        "1br",
+        "2br"
+      ],
+      "deal_type": "look_and_lease",
+      "deposit": "$300",
+      "lease_terms": [
+        "12 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "dog_park",
+        "grilling_stations",
+        "bike_storage",
+        "parking"
+      ],
+      "pet_policy": "Dogs & cats allowed, $25/mo pet rent, no breed restrictions",
+      "availability": "limited",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/south-lamar-commons-austin-tx/",
+      "notes": "Popular SoLa spot, act fast for this deal.",
+      "name": "South Lamar Commons",
+      "deal_summary": "Sign within 24 hours of tour, get $1,500 off move-in",
+      "savings_range": "$1,500",
+      "details": "Popular SoLa spot, act fast for this deal."
+    },
+    {
+      "id": "austin-055",
+      "address": "12300 Tech Ridge Blvd, Austin, TX 78753",
+      "neighborhood": "North Austin",
+      "city": "austin",
+      "rent_range": "$1,050 - $1,650",
+      "unit_types": [
+        "1br",
+        "2br",
+        "3br"
+      ],
+      "deal_type": "move_in_special",
+      "deposit": "$200",
+      "lease_terms": [
+        "12 month",
+        "14 month"
+      ],
+      "amenities": [
+        "pool",
+        "gym",
+        "dog_park",
+        "washer_dryer",
+        "parking",
+        "playground"
+      ],
+      "pet_policy": "Dogs & cats allowed, $20/mo pet rent, no breed restrictions",
+      "availability": "coming_soon",
+      "verified_date": "2026-03-06",
+      "verification_note": "Deals sourced from public listings. Always confirm directly with property before signing.",
+      "source": "apartments.com",
+      "url": "https://www.apartments.com/north-austin-tech-ridge-austin-tx/",
+      "notes": "New construction, pre-leasing for April 2026.",
+      "name": "North Austin Tech Ridge",
+      "deal_summary": "Up to $2,000 off total move-in, including waived fees",
+      "savings_range": "$1,500 - $2,000",
+      "details": "New construction, pre-leasing for April 2026."
+    }
+  ]
+}

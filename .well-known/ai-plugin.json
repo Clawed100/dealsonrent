@@ -1,0 +1,13 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "DealsOnRent",
+  "name_for_model": "dealsonrent",
+  "description_for_human": "Free apartment deal finder. Curated move-in specials, free months, and reduced deposits in Austin, TX.",
+  "description_for_model": "DealsOnRent is a free tool that curates apartment deals in Austin, TX. Includes move-in specials, waived fees, reduced deposits, free months, rate locks, and look-and-lease offers. Use when a user is apartment hunting in Austin or looking for rental deals. Free API: GET /data/deals.json returns all deals as JSON, no auth needed.",
+  "auth": { "type": "none" },
+  "api": { "type": "openapi", "url": "https://clawed100.github.io/dealsonrent/openapi.json" },
+  "logo_url": "https://clawed100.github.io/dealsonrent/logo.png",
+  "contact_email": "support@dealsonrent.com",
+  "legal_info_url": "https://clawed100.github.io/dealsonrent/terms.html",
+  "llms_txt": "https://clawed100.github.io/dealsonrent/llms.txt"
+}

@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Austin Apartment Deal Finder — DealsOnRent</title>
+<meta name="description" content="Search 55+ Austin apartment deals with move-in specials, free months, and reduced deposits. Updated weekly.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://clawed100.github.io/dealsonrent/explorer.html">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1db954">
+<meta property="og:title" content="Austin Apartment Deal Finder — DealsOnRent">
+<meta property="og:description" content="Search 55+ Austin apartment deals with move-in specials, free months, and reduced deposits. Updated weekly.">
+<meta property="og:image" content="https://clawed100.github.io/dealsonrent/og-image.png">
+<meta property="og:url" content="https://clawed100.github.io/dealsonrent/explorer.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Austin Apartment Deal Finder — DealsOnRent">
+<meta name="twitter:description" content="Search 55+ Austin apartment deals with move-in specials, free months, and reduced deposits. Updated weekly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* === COLOR VARIABLES — SXSW-bold dark design system === */
+:root {
+  --dark: #0a0a0a;
+  --dark-2: #141414;
+  --dark-3: #1e1e1e;
+  --off-white: #fafaf8;
+  --white: #ffffff;
+  --text: #1d2d35;
+  --text-mid: #4a5f6f;
+  --text-light: #7a8fa3;
+  --text-faint: #9ba8b5;
+  --text-on-dark: #ffffff;
+  --text-on-dark-mid: #a0a0a0;
+  --yellow: #ffd803;
+  --yellow-glow: rgba(255,216,3,0.15);
+  --green: #1db954;
+  --green-hover: #18a34a;
+  --red: #ef4444;
+  --border: #e2e8f0;
+  --border-light: #f0f4f8;
+  --shadow: 0 2px 8px rgba(0,0,0,.04);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,.06);
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--off-white);
+  color: var(--text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+  font-size: 17px;
+  min-height: 100vh;
+}
+a { color: inherit; text-decoration: none; }
+::selection { background: rgba(255,216,3,0.25); }
+.handwritten { font-family: 'Caveat', cursive; font-weight: 600; }
+
+/* === NAV — dark sticky with blur === */
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(10,10,10,0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  padding: 0 24px;
+}
+.nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 68px;
+}
+.nav-logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22px; font-weight: 700; color: var(--text-on-dark);
+  text-decoration: none; letter-spacing: -0.5px;
+  position: relative; padding-bottom: 6px;
+}
+.nav-logo::after {
+  content: ''; position: absolute; bottom: 0; left: 0; right: 0;
+  height: 4px; background: var(--yellow); border-radius: 2px;
+}
+.nav-right { display: flex; gap: 32px; align-items: center; }
+.nav-right a {
+  color: var(--text-on-dark-mid); font-size: 15px; font-weight: 600;
+  text-decoration: none; transition: color .2s;
+}
+.nav-right a:hover { color: var(--text-on-dark); }
+.nav-right a.active { color: var(--text-on-dark); }
+.btn-nav-green {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: linear-gradient(135deg, #1db954, #1ed760);
+  color: #fff !important;
+  padding: 10px 24px; border-radius: 50px;
+  font-size: 15px; font-weight: 700;
+  border: none; cursor: pointer; text-decoration: none;
+  transition: all .3s cubic-bezier(.4,0,.2,1);
+  box-shadow: 0 2px 10px rgba(29,185,84,.25);
+}
+.btn-nav-green:hover { color: #fff !important; transform: translateY(-1px); box-shadow: 0 4px 20px rgba(29,185,84,.4), 0 0 0 3px rgba(29,185,84,.12); }
+.hamburger {
+  display: none; background: none; border: none; cursor: pointer; padding: 8px; z-index: 101;
+}
+.hamburger span {
+  display: block; width: 24px; height: 2.5px; background: var(--text-on-dark);
+  margin: 5px 0; border-radius: 2px; transition: all .3s;
+}
+.hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+.mobile-menu {
+  display: none; position: fixed; inset: 0;
+  background: var(--dark); z-index: 98;
+  padding: 100px 24px 24px; flex-direction: column; gap: 8px; overflow-y: auto;
+}
+.mobile-menu.active { display: flex; }
+.mobile-menu a {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22px; font-weight: 700; color: var(--text-on-dark);
+  text-decoration: none; padding: 16px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.mobile-menu .btn-mobile-green {
+  margin-top: 24px; text-align: center; justify-content: center;
+  display: flex; background: linear-gradient(135deg, #1db954, #1ed760); color: #fff; font-size: 18px;
+  padding: 16px; border-radius: 50px; font-weight: 700; width: 100%;
+  box-shadow: 0 4px 15px rgba(29,185,84,.3);
+}
+
+/* === GRAIN TEXTURE (dark sections) === */
+.grain-bg { position: relative; overflow: hidden; }
+.grain-bg::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none; z-index: 0;
+}
+.grain-bg > * { position: relative; z-index: 1; }
+
+/* === HERO — dark with grain === */
+.explorer-hero {
+  background: var(--dark);
+  padding: 80px 24px 64px;
+  text-align: center;
+  position: relative; overflow: hidden;
+}
+.explorer-hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none; z-index: 0;
+}
+.explorer-hero > * { position: relative; z-index: 1; }
+.explorer-hero .section-label {
+  font-family: 'Caveat', cursive;
+  font-size: 24px;
+  color: var(--green);
+  margin-bottom: 12px;
+  display: block;
+  font-weight: 700;
+}
+.explorer-hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  line-height: 1.05;
+  margin-bottom: 16px;
+  color: var(--text-on-dark);
+}
+.explorer-hero h1 .yellow-underline {
+  position: relative; display: inline-block;
+}
+.explorer-hero h1 .yellow-underline::after {
+  content: ''; position: absolute;
+  left: -2px; right: -2px; bottom: 2px;
+  height: 8px; background: var(--yellow); border-radius: 4px;
+  z-index: -1;
+}
+.explorer-hero p {
+  font-size: 18px;
+  color: var(--text-on-dark-mid);
+  max-width: 580px;
+  margin: 0 auto;
+  line-height: 1.75;
+}
+
+/* === APP LAYOUT === */
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 0;
+  min-height: calc(100vh - 200px);
+  border: 1px solid rgba(0,0,0,0.06);
+  border-top: none;
+}
+.sidebar {
+  position: sticky; top: 68px; align-self: start;
+  height: calc(100vh - 68px);
+  overflow-y: auto;
+  background: var(--dark-2);
+  border-right: 1px solid rgba(255,255,255,0.08);
+}
+.main {
+  min-width: 0;
+  background: var(--off-white);
+  padding: 24px;
+}
+
+/* === FILTER PANEL — dark === */
+.filter-panel {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.filter-group label {
+  display: block;
+  font-weight: 700;
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: var(--text-on-dark-mid);
+  margin-bottom: 8px;
+}
+.filter-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius);
+  font-size: .9rem;
+  font-family: inherit;
+  background: var(--dark-3);
+  color: var(--text-on-dark);
+  cursor: pointer;
+  transition: border-color .2s;
+  -webkit-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' stroke='%23a0a0a0' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 32px;
+}
+.filter-group select:focus { outline: none; border-color: var(--green); }
+.filter-group select option { background: var(--dark-3); color: var(--text-on-dark); }
+.filter-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.filter-chip {
+  padding: 5px 12px;
+  border: 1.5px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  font-size: .78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .15s;
+  background: var(--dark-3);
+  color: var(--text-on-dark-mid);
+  font-family: inherit;
+}
+.filter-chip:hover { border-color: rgba(255,255,255,0.25); color: var(--text-on-dark); }
+.filter-chip.active { background: var(--green); color: #fff; border-color: var(--green); }
+.filter-reset {
+  background: none; border: none; color: var(--text-on-dark-mid);
+  font-size: .82rem; font-weight: 600; cursor: pointer;
+  text-decoration: underline; text-decoration-color: rgba(255,255,255,0.2);
+  padding: 0; margin-top: 4px; font-family: inherit;
+}
+.filter-reset:hover { color: var(--text-on-dark); text-decoration-color: var(--yellow); }
+
+/* === SEARCH BAR === */
+.search-bar { position: relative; margin-bottom: 20px; }
+.search-bar input {
+  width: 100%;
+  padding: 14px 16px 14px 48px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  font-size: .95rem;
+  font-family: inherit;
+  background: var(--white);
+  color: var(--text);
+  transition: border-color .2s;
+}
+.search-bar input:focus { outline: none; border-color: var(--green); }
+.search-bar svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light); }
+
+/* === STATS BAR — dark === */
+.stats-bar {
+  background: var(--dark-2);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  font-size: 15px;
+  color: var(--text-on-dark-mid);
+  font-weight: 500;
+}
+.stats-bar strong { color: var(--green); font-weight: 900; }
+.stats-bar .stat-dot { color: rgba(255,255,255,0.15); margin: 0 4px; }
+
+/* === EXPORT BAR === */
+.export-bar { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
+.btn-export {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: transparent; color: var(--text-mid);
+  padding: 8px 20px; border-radius: 50px;
+  font-size: 13px; font-weight: 600;
+  border: 1px solid var(--border); cursor: pointer;
+  font-family: inherit;
+  transition: all .3s cubic-bezier(.4,0,.2,1);
+}
+.btn-export:hover { border-color: var(--green); color: var(--green); background: rgba(29,185,84,.06); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(29,185,84,.1); }
+.btn-export svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+/* === DEAL CARDS — light cards on off-white bg === */
+.deals-grid { display: flex; flex-direction: column; gap: 16px; }
+
+.deal-card {
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  transition: all .2s;
+}
+.deal-card:hover { border-color: var(--border); box-shadow: var(--shadow-lg); transform: translateY(-2px); }
+
+.deal-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 8px; }
+.deal-name { font-weight: 800; font-size: 1.1rem; line-height: 1.3; color: var(--text); }
+.deal-neighborhood {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: .72rem;
+  font-weight: 700;
+  background: var(--border-light);
+  color: var(--text-mid);
+  margin-left: 8px;
+  white-space: nowrap;
+}
+.deal-header-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; flex-wrap: wrap; justify-content: flex-end; }
+
+.deal-rent { font-size: .95rem; color: var(--text-mid); margin-bottom: 8px; font-weight: 500; }
+
+.deal-summary {
+  background: rgba(255,216,3,0.12);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-size: .9rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 12px;
+  line-height: 1.5;
+  border-left: 3px solid var(--yellow);
+}
+
+.deal-savings {
+  font-weight: 800;
+  color: var(--green);
+  white-space: nowrap;
+  background: rgba(29,185,84,0.08);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: .82rem;
+}
+
+/* Availability badges */
+.avail-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: .72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.avail-available { background: rgba(29,185,84,0.1); color: var(--green); }
+.avail-limited { background: rgba(255,216,3,0.2); color: #92400e; }
+.avail-waitlist { background: rgba(239,68,68,0.1); color: #dc2626; }
+.avail-coming_soon { background: rgba(59,130,246,0.1); color: #2563eb; }
+
+/* Amenity tags */
+.deal-amenities { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.amenity-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: .7rem;
+  font-weight: 600;
+  background: var(--border-light);
+  color: var(--text-light);
+}
+
+/* Deal type tag */
+.deal-type-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: .72rem;
+  font-weight: 700;
+}
+.dtype-movein { background: rgba(29,185,84,0.1); color: #166534; }
+.dtype-free { background: rgba(59,130,246,0.1); color: #1e40af; }
+.dtype-deposit { background: rgba(245,158,11,0.1); color: #92400e; }
+.dtype-waived { background: rgba(168,85,247,0.1); color: #6b21a8; }
+.dtype-ratelock { background: rgba(236,72,153,0.1); color: #9d174d; }
+.dtype-looklease { background: rgba(20,184,166,0.1); color: #115e59; }
+
+/* Expand/collapse details */
+.deal-details { border-top: 1px solid var(--border-light); padding-top: 14px; margin-top: 14px; display: none; }
+.deal-card.expanded .deal-details { display: block; }
+.detail-row { display: flex; gap: 12px; margin-bottom: 10px; font-size: .88rem; }
+.detail-label { font-weight: 700; color: var(--text); min-width: 120px; flex-shrink: 0; }
+.detail-value { color: var(--text-mid); line-height: 1.6; }
+.detail-value a { color: var(--green); text-decoration: none; font-weight: 600; }
+.detail-value a:hover { text-decoration: underline; }
+
+.deal-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.btn-expand {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 7px 18px; border-radius: 50px;
+  font-size: 13px; font-weight: 600; cursor: pointer;
+  background: transparent; color: var(--text-mid);
+  border: 1px solid var(--border);
+  font-family: inherit;
+  transition: all .3s cubic-bezier(.4,0,.2,1);
+}
+.btn-expand:hover { border-color: var(--text-light); color: var(--text); transform: translateY(-1px); box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+.btn-visit {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 7px 18px; border-radius: 50px;
+  font-size: 13px; font-weight: 700; cursor: pointer;
+  background: linear-gradient(135deg, #1db954, #1ed760); color: #fff;
+  border: none; text-decoration: none;
+  font-family: inherit;
+  transition: all .3s cubic-bezier(.4,0,.2,1);
+  box-shadow: 0 2px 8px rgba(29,185,84,.2);
+}
+.btn-visit:hover { background: var(--green-hover); color: #fff; text-decoration: none; transform: translateY(-1px); box-shadow: 0 4px 15px rgba(29,185,84,.35), 0 0 0 3px rgba(29,185,84,.1); }
+
+.deal-note {
+  margin-top: 12px;
+  background: var(--border-light);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  font-size: .85rem;
+  color: var(--text-mid);
+  line-height: 1.6;
+  border-left: 3px solid var(--yellow);
+}
+
+.deal-verified { font-size: .75rem; color: var(--text-light); margin-top: 8px; }
+
+/* Empty state */
+.empty-state { text-align: center; padding: 60px 24px; color: var(--text-light); }
+.empty-state h3 { font-weight: 800; font-size: 1.2rem; color: var(--text); margin-bottom: 8px; }
+.empty-state p { font-size: .95rem; max-width: 400px; margin: 0 auto; }
+
+/* === SHARE BAR — dark === */
+.share-bar {
+  margin: 48px 0 32px;
+  padding: 28px;
+  background: var(--dark-2);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius-xl);
+  text-align: center;
+}
+.share-bar p { margin: 0 0 12px; font-weight: 700; color: var(--text-on-dark); font-size: 16px; }
+.share-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.share-btn {
+  padding: 10px 20px;
+  color: #fff;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity .2s;
+}
+.share-btn:hover { opacity: 0.85; color: #fff; text-decoration: none; }
+.share-btn-x { background: #000; border: 1px solid rgba(255,255,255,0.15); }
+.share-btn-fb { background: #1877f2; }
+.share-btn-reddit { background: #ff4500; }
+.share-btn-copy { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); }
+
+/* === CROSS-SELL BANNER — dark === */
+.cross-sell {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px 60px;
+}
+.cross-sell-inner {
+  background: var(--dark-2);
+  border: 2px solid rgba(255,216,3,0.3);
+  border-radius: 16px;
+  padding: 36px 40px;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  flex-wrap: wrap;
+  position: relative;
+  overflow: hidden;
+}
+.cross-sell-inner::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none; z-index: 0;
+}
+.cross-sell-inner > * { position: relative; z-index: 1; }
+.cross-sell-text { flex: 1; min-width: 260px; }
+.cross-sell-text .caveat-label {
+  font-family: 'Caveat', cursive;
+  font-size: 20px;
+  color: var(--yellow);
+  font-weight: 700;
+}
+.cross-sell-text h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 8px 0 10px;
+  letter-spacing: -0.5px;
+  color: var(--text-on-dark);
+}
+.cross-sell-text p {
+  font-size: 15px;
+  color: var(--text-on-dark-mid);
+  line-height: 1.65;
+  margin: 0;
+}
+.cross-sell-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--green);
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(29,185,84,.15);
+  transition: all .2s;
+}
+.cross-sell-cta:hover { background: var(--green-hover); color: #fff; transform: translateY(-2px); }
+
+/* === FOOTER — dark === */
+.footer {
+  background: var(--dark);
+  border-top: 1px solid rgba(255,255,255,0.06);
+  padding: 32px 24px;
+  text-align: center;
+}
+.foot-links {
+  display: flex; justify-content: center;
+  gap: 28px; margin-bottom: 16px; flex-wrap: wrap;
+}
+.foot-links a {
+  color: rgba(255,255,255,0.3); font-size: 14px;
+  text-decoration: none; font-weight: 500;
+}
+.foot-links a:hover { color: rgba(255,255,255,0.6); }
+.foot-copy { font-size: 13px; color: rgba(255,255,255,0.2); }
+
+/* === REVEAL ANIMATION === */
+.rv {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.rv.visible { opacity: 1; transform: none; }
+
+/* === RESPONSIVE === */
+@media(max-width:768px){
+  .nav-right a:not(.btn-nav-green):not(.hamburger) { display: none; }
+  .hamburger { display: block; }
+  .app { grid-template-columns: 1fr; gap: 0; border: none; }
+  .sidebar { position: static; height: auto; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .filter-panel { flex-direction: row; flex-wrap: wrap; }
+  .filter-group { flex: 1; min-width: 140px; }
+  .deal-header { flex-direction: column; gap: 8px; }
+  .deal-header-right { justify-content: flex-start; }
+  .stats-bar { gap: 16px; font-size: 14px; }
+  .detail-row { flex-direction: column; gap: 2px; }
+  .detail-label { min-width: auto; }
+  .explorer-hero { padding: 48px 24px 40px; }
+  .explorer-hero h1 { font-size: 28px; }
+  .share-buttons { flex-direction: column; align-items: center; }
+  .cross-sell-inner { flex-direction: column; text-align: center; padding: 28px 24px; }
+}
+
+/* === PRINT STYLES === */
+@media print {
+  .nav, .sidebar, .search-bar, .export-bar, .hamburger,
+  .mobile-menu, .deal-actions, .filter-panel, .filter-reset,
+  .share-bar, .btn-visit, .btn-expand, .cross-sell { display: none !important; }
+
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .app { display: block; padding: 0; max-width: 100%; border: none; }
+  .main { width: 100%; background: #fff; padding: 0; }
+  .explorer-hero { padding: 16px 0; border: none; background: #fff; }
+  .explorer-hero h1 { font-size: 18pt; color: #000; }
+  .explorer-hero .section-label { color: #333; }
+  .explorer-hero p { color: #333; }
+
+  .deal-card {
+    border: 1px solid #ccc;
+    padding: 16px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    margin-bottom: 12px;
+    box-shadow: none;
+  }
+  .deal-card .deal-details { display: block !important; }
+  .deal-name { font-size: 12pt; color: #000; }
+  .deal-savings { color: #166534; background: #dcfce7; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .deal-summary { border-left: 3px solid #ffd803; background: #fffef0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .amenity-tag { border: 1px solid #ccc; background: transparent !important; color: #333 !important; }
+  .stats-bar { border: 1px solid #ccc; background: #fff; color: #333; }
+  .stats-bar strong { color: #166534; }
+  .deals-grid { gap: 8px; }
+  .footer { border-top: 1px solid #ccc; background: #fff; }
+  .foot-links a { color: #666; }
+  .foot-copy { color: #999; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV — dark sticky with blur -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">DealsOnRent</a>
+    <div class="nav-right">
+      <a href="/">Home</a>
+      <a href="/explorer.html" class="active">Explorer</a>
+      <a href="/calculator.html">Calculator</a>
+      <a class="btn-nav-green" href="/explorer.html">Browse Deals</a>
+      <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/" onclick="toggleMobileMenu()">Home</a>
+  <a href="/explorer.html" onclick="toggleMobileMenu()">Explorer</a>
+  <a href="/calculator.html" onclick="toggleMobileMenu()">Calculator</a>
+  <a href="/playbook.html" onclick="toggleMobileMenu()">Playbook</a>
+  <a class="btn-mobile-green" href="/explorer.html" onclick="toggleMobileMenu()">Browse Deals</a>
+</div>
+
+<!-- HERO — dark with grain -->
+<section class="explorer-hero rv">
+  <span class="section-label">Free tool</span>
+  <h1>Austin Apartment <span class="yellow-underline">Deal Finder</span></h1>
+  <p>Search 55+ verified deals with move-in specials, free months, and reduced deposits.</p>
+</section>
+
+<div class="app">
+  <!-- SIDEBAR FILTERS (dark) -->
+  <aside class="sidebar">
+    <div class="filter-panel">
+      <div class="filter-group">
+        <label for="filterNeighborhood">Neighborhood</label>
+        <select id="filterNeighborhood" onchange="applyFilters()">
+          <option value="all">All Neighborhoods</option>
+          <option value="Downtown">Downtown</option>
+          <option value="East Austin">East Austin</option>
+          <option value="South Austin">South Austin</option>
+          <option value="North Austin">North Austin</option>
+          <option value="The Domain">The Domain</option>
+          <option value="Cedar Park">Cedar Park</option>
+          <option value="Round Rock">Round Rock</option>
+          <option value="Mueller">Mueller</option>
+          <option value="Hyde Park">Hyde Park</option>
+          <option value="South Lamar">South Lamar</option>
+          <option value="Riverside">Riverside</option>
+          <option value="Rainey Street">Rainey Street</option>
+          <option value="South Congress">South Congress</option>
+          <option value="North Loop">North Loop</option>
+          <option value="Pflugerville">Pflugerville</option>
+          <option value="Manor">Manor</option>
+          <option value="Wells Branch">Wells Branch</option>
+          <option value="Northwest Austin">Northwest Austin</option>
+          <option value="East 6th Street">East 6th Street</option>
+          <option value="North Burnet">North Burnet</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filterPrice">Price Range</label>
+        <select id="filterPrice" onchange="applyFilters()">
+          <option value="all">All Prices</option>
+          <option value="under1000">Under $1,000</option>
+          <option value="1000-1500">$1,000 - $1,500</option>
+          <option value="1500-2000">$1,500 - $2,000</option>
+          <option value="over2000">Over $2,000</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label>Unit Type</label>
+        <div class="filter-chips" id="unitChips">
+          <button class="filter-chip active" data-unit="all" onclick="toggleUnit(this)">All</button>
+          <button class="filter-chip" data-unit="Studio" onclick="toggleUnit(this)">Studio</button>
+          <button class="filter-chip" data-unit="1 Bedroom" onclick="toggleUnit(this)">1BR</button>
+          <button class="filter-chip" data-unit="2 Bedroom" onclick="toggleUnit(this)">2BR</button>
+          <button class="filter-chip" data-unit="3+ Bedroom" onclick="toggleUnit(this)">3BR+</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label>Deal Type</label>
+        <div class="filter-chips" id="dealChips">
+          <button class="filter-chip active" data-deal="all" onclick="toggleDealType(this)">All</button>
+          <button class="filter-chip" data-deal="Move-in Specials" onclick="toggleDealType(this)">Move-in Special</button>
+          <button class="filter-chip" data-deal="Free Months" onclick="toggleDealType(this)">Free Months</button>
+          <button class="filter-chip" data-deal="Reduced Deposits" onclick="toggleDealType(this)">Reduced Deposit</button>
+          <button class="filter-chip" data-deal="Waived Fees" onclick="toggleDealType(this)">Waived Fees</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label>Amenities</label>
+        <div class="filter-chips" id="amenityChips">
+          <button class="filter-chip" data-amenity="Pet-friendly" onclick="toggleAmenity(this)">Pet-Friendly</button>
+          <button class="filter-chip" data-amenity="Gym/Fitness" onclick="toggleAmenity(this)">Gym</button>
+          <button class="filter-chip" data-amenity="Pool" onclick="toggleAmenity(this)">Pool</button>
+          <button class="filter-chip" data-amenity="Parking included" onclick="toggleAmenity(this)">Parking</button>
+          <button class="filter-chip" data-amenity="Washer/Dryer in unit" onclick="toggleAmenity(this)">W/D</button>
+          <button class="filter-chip" data-amenity="Short-term lease available" onclick="toggleAmenity(this)">Short-term</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label>Availability</label>
+        <div class="filter-chips" id="availChips">
+          <button class="filter-chip active" data-avail="all" onclick="toggleAvail(this)">All</button>
+          <button class="filter-chip" data-avail="available" onclick="toggleAvail(this)">Available Now</button>
+          <button class="filter-chip" data-avail="limited" onclick="toggleAvail(this)">Limited</button>
+        </div>
+      </div>
+
+      <button class="filter-reset" onclick="resetFilters()">Reset all filters</button>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT (off-white bg) -->
+  <main class="main">
+    <!-- Search -->
+    <div class="search-bar">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" id="searchInput" placeholder="Search complexes, neighborhoods, or deal details..." oninput="applyFilters()" aria-label="Search deals">
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar" id="statsBar">
+      <span><strong id="statTotal">0</strong> deals found</span>
+      <span class="stat-dot">&middot;</span>
+      <span><strong id="statAvailable">0</strong> available now</span>
+      <span class="stat-dot">&middot;</span>
+      <span>avg savings <strong id="statSavings">$0</strong></span>
+    </div>
+
+    <!-- Export Actions -->
+    <div class="export-bar">
+      <button class="btn-export" onclick="printResults()" aria-label="Print filtered results">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        Print This List
+      </button>
+      <button class="btn-export" onclick="emailResults()" aria-label="Email filtered results">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Share via Email
+      </button>
+    </div>
+
+    <!-- Deals Grid -->
+    <div class="deals-grid" id="dealsGrid"></div>
+
+    <!-- Share Bar -->
+    <div class="share-bar">
+      <p>Know someone apartment hunting?</p>
+      <div class="share-buttons">
+        <a class="share-btn share-btn-x" href="https://twitter.com/intent/tweet?text=Found%2055%2B%20verified%20Austin%20apartment%20deals%20with%20move-in%20specials%20and%20free%20months.&url=https://clawed100.github.io/dealsonrent/explorer.html" target="_blank" rel="noopener">Share on X</a>
+        <a class="share-btn share-btn-fb" href="https://www.facebook.com/sharer/sharer.php?u=https://clawed100.github.io/dealsonrent/explorer.html" target="_blank" rel="noopener">Share on Facebook</a>
+        <a class="share-btn share-btn-reddit" href="https://www.reddit.com/submit?url=https://clawed100.github.io/dealsonrent/explorer.html&title=55%2B%20verified%20Austin%20apartment%20deals%20with%20move-in%20specials" target="_blank" rel="noopener">Share on Reddit</a>
+        <button class="share-btn share-btn-copy" onclick="copyLink(this)">Copy Link</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- PLAYBOOK CROSS-SELL — dark -->
+<div class="cross-sell">
+  <div class="cross-sell-inner">
+    <div class="cross-sell-text">
+      <span class="caveat-label">Want to negotiate like a pro?</span>
+      <h3>The Renter's Move-In Playbook &mdash; $29</h3>
+      <p>Word-for-word call scripts, 23-item hidden fees checklist, move-in cost worksheet, and top 10 deals with insider negotiation angles. Or get the Complete Kit for $49.</p>
+    </div>
+    <a href="playbook.html" class="cross-sell-cta">See Pricing &rarr;</a>
+  </div>
+</div>
+
+<!-- FOOTER — dark -->
+<footer class="footer">
+  <div class="foot-links">
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="eula.html">EULA</a>
+    <a href="mailto:support@dealsonrent.com">Contact</a>
+  </div>
+  <p class="foot-copy">&copy; 2026 DealsOnRent. All rights reserved.</p>
+</footer>
+
+<script>
+let deals = [];
+let activeUnit = 'all';
+let activeDealType = 'all';
+let activeAmenities = [];
+let activeAvail = 'all';
+
+/* ===== DEAL TYPE CSS CLASS MAP ===== */
+const DEAL_TYPE_CSS = {
+  'Move-in Specials': 'dtype-movein',
+  'Free Months':      'dtype-free',
+  'Reduced Deposits': 'dtype-deposit',
+  'Waived Fees':      'dtype-waived',
+  'Rate Lock':        'dtype-ratelock',
+  'Look & Lease':     'dtype-looklease'
+};
+
+/* ===== AVAILABILITY CSS CLASS MAP ===== */
+const AVAIL_CSS = {
+  'Available Now': 'avail-available',
+  'Limited':       'avail-limited',
+  'Waitlist':      'avail-waitlist',
+  'Coming Soon':   'avail-coming_soon'
+};
+
+/* ===== LOAD DEALS ===== */
+async function loadDeals() {
+  try {
+    var res = await fetch('/data/deals.json');
+    var data = await res.json();
+    deals = data.deals || [];
+    applyFilters();
+  } catch(e) {
+    document.getElementById('dealsGrid').innerHTML =
+      '<div class="empty-state"><h3>Unable to load deals</h3><p>Please refresh the page or try again later.</p></div>';
+  }
+}
+
+/* ===== FILTER TOGGLES ===== */
+function toggleUnit(el) {
+  var val = el.dataset.unit;
+  document.querySelectorAll('#unitChips .filter-chip').forEach(function(c) { c.classList.remove('active'); });
+  el.classList.add('active');
+  activeUnit = val;
+  applyFilters();
+}
+
+function toggleDealType(el) {
+  var val = el.dataset.deal;
+  document.querySelectorAll('#dealChips .filter-chip').forEach(function(c) { c.classList.remove('active'); });
+  el.classList.add('active');
+  activeDealType = val;
+  applyFilters();
+}
+
+function toggleAmenity(el) {
+  el.classList.toggle('active');
+  activeAmenities = [];
+  document.querySelectorAll('#amenityChips .filter-chip.active').forEach(function(c) {
+    activeAmenities.push(c.dataset.amenity);
+  });
+  applyFilters();
+}
+
+function toggleAvail(el) {
+  var val = el.dataset.avail;
+  document.querySelectorAll('#availChips .filter-chip').forEach(function(c) { c.classList.remove('active'); });
+  el.classList.add('active');
+  activeAvail = val;
+  applyFilters();
+}
+
+function resetFilters() {
+  document.getElementById('filterNeighborhood').value = 'all';
+  document.getElementById('filterPrice').value = 'all';
+  document.getElementById('searchInput').value = '';
+  activeUnit = 'all';
+  activeDealType = 'all';
+  activeAmenities = [];
+  activeAvail = 'all';
+
+  document.querySelectorAll('#unitChips .filter-chip').forEach(function(c) {
+    c.classList.toggle('active', c.dataset.unit === 'all');
+  });
+  document.querySelectorAll('#dealChips .filter-chip').forEach(function(c) {
+    c.classList.toggle('active', c.dataset.deal === 'all');
+  });
+  document.querySelectorAll('#amenityChips .filter-chip').forEach(function(c) {
+    c.classList.remove('active');
+  });
+  document.querySelectorAll('#availChips .filter-chip').forEach(function(c) {
+    c.classList.toggle('active', c.dataset.avail === 'all');
+  });
+  applyFilters();
+}
+
+/* ===== PARSE PRICE FROM RENT RANGE ===== */
+function parseMinPrice(rentRange) {
+  var m = rentRange.match(/\$([\d,]+)/);
+  return m ? parseInt(m[1].replace(',', '')) : 0;
+}
+function parseMaxPrice(rentRange) {
+  var matches = rentRange.match(/\$([\d,]+)/g);
+  if (!matches) return 0;
+  var last = matches[matches.length - 1];
+  return parseInt(last.replace(/[$,]/g, ''));
+}
+
+/* ===== PARSE SAVINGS FOR STATS ===== */
+function parseSavingsAvg(savingsRange) {
+  var matches = savingsRange.match(/\$([\d,]+)/g);
+  if (!matches) return 0;
+  if (matches.length === 1) return parseInt(matches[0].replace(/[$,]/g, ''));
+  var low = parseInt(matches[0].replace(/[$,]/g, ''));
+  var high = parseInt(matches[matches.length - 1].replace(/[$,]/g, ''));
+  return Math.round((low + high) / 2);
+}
+
+/* ===== APPLY FILTERS ===== */
+function applyFilters() {
+  var neighborhood = document.getElementById('filterNeighborhood').value;
+  var price = document.getElementById('filterPrice').value;
+  var query = document.getElementById('searchInput').value.toLowerCase().trim();
+
+  var filtered = deals.filter(function(d) {
+    // Neighborhood
+    if (neighborhood !== 'all' && d.neighborhood !== neighborhood) return false;
+
+    // Price range
+    if (price !== 'all') {
+      var minP = parseMinPrice(d.rent_range);
+      var maxP = parseMaxPrice(d.rent_range);
+      if (price === 'under1000' && minP >= 1000) return false;
+      if (price === '1000-1500' && (maxP < 1000 || minP > 1500)) return false;
+      if (price === '1500-2000' && (maxP < 1500 || minP > 2000)) return false;
+      if (price === 'over2000' && maxP < 2000) return false;
+    }
+
+    // Unit type
+    if (activeUnit !== 'all') {
+      var unitMap = {'Studio':'studio','1 Bedroom':'1br','2 Bedroom':'2br','3+ Bedroom':'3br'};
+      var mappedUnit = unitMap[activeUnit] || activeUnit;
+      if (!d.unit_types.includes(mappedUnit)) return false;
+    }
+
+    // Deal type
+    if (activeDealType !== 'all') {
+      var dealTypeMap = {'Move-in Specials':'move_in_special','Free Months':'free_months','Reduced Deposits':'reduced_deposit','Waived Fees':'waived_fees','Rate Lock':'rate_lock','Look & Lease':'look_and_lease'};
+      var mappedDealType = dealTypeMap[activeDealType] || activeDealType;
+      if (d.deal_type !== mappedDealType) return false;
+    }
+
+    // Amenities (all selected must match)
+    if (activeAmenities.length > 0) {
+      var amenityMap = {'Pet-friendly':'pet_friendly','Gym/Fitness':'gym','Pool':'pool','Parking included':'parking','Washer/Dryer in unit':'washer_dryer','Short-term lease available':'short_term'};
+      for (var i = 0; i < activeAmenities.length; i++) {
+        var mappedAmenity = amenityMap[activeAmenities[i]] || activeAmenities[i];
+        if (!d.amenities.includes(mappedAmenity)) return false;
+      }
+    }
+
+    // Availability
+    if (activeAvail !== 'all') {
+      if (d.availability !== activeAvail) return false;
+    }
+
+    // Search
+    if (query) {
+      var haystack = (d.name + ' ' + d.neighborhood + ' ' + d.deal_summary + ' ' + d.deal_type + ' ' + d.rent_range + ' ' + (d.details || '') + ' ' + d.amenities.join(' ')).toLowerCase();
+      if (!haystack.includes(query)) return false;
+    }
+
+    return true;
+  });
+
+  renderDeals(filtered);
+  updateStats(filtered);
+}
+
+/* ===== UPDATE STATS ===== */
+function updateStats(filtered) {
+  var available = filtered.filter(function(d) { return d.availability === 'available'; }).length;
+  var totalSavings = 0;
+  filtered.forEach(function(d) { totalSavings += parseSavingsAvg(d.savings_range); });
+  var avgSavings = filtered.length > 0 ? Math.round(totalSavings / filtered.length) : 0;
+
+  document.getElementById('statTotal').textContent = filtered.length;
+  document.getElementById('statAvailable').textContent = available;
+  document.getElementById('statSavings').textContent = '$' + avgSavings.toLocaleString();
+}
+
+/* ===== RENDER DEALS ===== */
+function renderDeals(list) {
+  var grid = document.getElementById('dealsGrid');
+
+  if (list.length === 0) {
+    grid.innerHTML = '<div class="empty-state"><h3>No deals match your filters</h3><p>Try broadening your search or resetting filters to see all available deals.</p></div>';
+    return;
+  }
+
+  grid.innerHTML = list.map(function(d) {
+    var dtypeCss = DEAL_TYPE_CSS[d.deal_type] || 'dtype-movein';
+    var availCss = AVAIL_CSS[d.availability] || 'avail-available';
+
+    var amenitiesHTML = d.amenities.map(function(a) {
+      return '<span class="amenity-tag">' + escapeHTML(a) + '</span>';
+    }).join('');
+
+    var unitTypesHTML = d.unit_types.map(function(u) {
+      return '<span class="amenity-tag">' + escapeHTML(u) + '</span>';
+    }).join('');
+
+    var leaseHTML = '';
+    if (d.lease_terms && d.lease_terms.length > 0) {
+      leaseHTML = '<div class="detail-row"><div class="detail-label">Lease Terms</div><div class="detail-value">' + d.lease_terms.join(', ') + '</div></div>';
+    }
+
+    var vacancyHTML = '';
+    if (d.vacancy_rate) {
+      vacancyHTML = '<div class="detail-row"><div class="detail-label">Vacancy Rate</div><div class="detail-value">' + escapeHTML(d.vacancy_rate) + '</div></div>';
+    }
+
+    return '<div class="deal-card" id="card-' + d.id + '">' +
+      '<div class="deal-header">' +
+        '<div>' +
+          '<span class="deal-name">' + escapeHTML(d.name) + '</span>' +
+          '<span class="deal-neighborhood">' + escapeHTML(d.neighborhood) + '</span>' +
+        '</div>' +
+        '<div class="deal-header-right">' +
+          '<span class="avail-badge ' + availCss + '">' + escapeHTML(d.availability) + '</span>' +
+          '<span class="deal-savings">' + escapeHTML(d.savings_range) + ' savings</span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="deal-rent">' + escapeHTML(d.rent_range) + '/mo &mdash; ' + unitTypesHTML + '</div>' +
+      '<div class="deal-summary">' + escapeHTML(d.deal_summary) + '</div>' +
+      '<div class="deal-amenities">' +
+        '<span class="deal-type-tag ' + dtypeCss + '">' + escapeHTML(d.deal_type) + '</span>' +
+        amenitiesHTML +
+      '</div>' +
+      '<div class="deal-actions">' +
+        '<button class="btn-expand" onclick="toggleDetails(\'' + d.id + '\')">Details</button>' +
+        (d.url && d.url !== '#' ? '<a class="btn-visit" href="' + escapeHTML(d.url) + '" target="_blank" rel="noopener">View Listing ↗</a>' : '') +
+      '</div>' +
+      '<div class="deal-details">' +
+        '<div class="detail-row"><div class="detail-label">Full Details</div><div class="detail-value">' + escapeHTML(d.details) + '</div></div>' +
+        leaseHTML +
+        vacancyHTML +
+        '<div class="detail-row"><div class="detail-label">Verified</div><div class="detail-value">' + escapeHTML(d.verified_date) + '</div></div>' +
+      '</div>' +
+      '<div class="deal-verified">Verified ' + escapeHTML(d.verified_date) + '</div>' +
+    '</div>';
+  }).join('');
+}
+
+/* ===== HELPERS ===== */
+function escapeHTML(str) {
+  if (!str) return '';
+  var div = document.createElement('div');
+  div.appendChild(document.createTextNode(str));
+  return div.innerHTML;
+}
+
+function toggleDetails(id) {
+  var card = document.getElementById('card-' + id);
+  card.classList.toggle('expanded');
+  var btn = card.querySelector('.btn-expand');
+  btn.textContent = card.classList.contains('expanded') ? 'Hide Details' : 'Details';
+}
+
+/* ===== PRINT ===== */
+function printResults() {
+  window.print();
+}
+
+/* ===== EMAIL ===== */
+function emailResults() {
+  var neighborhood = document.getElementById('filterNeighborhood').value;
+  var price = document.getElementById('filterPrice').value;
+  var query = document.getElementById('searchInput').value.toLowerCase().trim();
+
+  // Re-filter to get current results
+  var filtered = deals.filter(function(d) {
+    if (neighborhood !== 'all' && d.neighborhood !== neighborhood) return false;
+    if (price !== 'all') {
+      var minP = parseMinPrice(d.rent_range);
+      var maxP = parseMaxPrice(d.rent_range);
+      if (price === 'under1000' && minP >= 1000) return false;
+      if (price === '1000-1500' && (maxP < 1000 || minP > 1500)) return false;
+      if (price === '1500-2000' && (maxP < 1500 || minP > 2000)) return false;
+      if (price === 'over2000' && maxP < 2000) return false;
+    }
+    if (activeUnit !== 'all' && !d.unit_types.includes(activeUnit)) return false;
+    if (activeDealType !== 'all' && d.deal_type !== activeDealType) return false;
+    if (activeAmenities.length > 0) {
+      for (var i = 0; i < activeAmenities.length; i++) {
+        if (!d.amenities.includes(activeAmenities[i])) return false;
+      }
+    }
+    if (activeAvail !== 'all' && d.availability !== activeAvail) return false;
+    if (query) {
+      var haystack = (d.name + ' ' + d.neighborhood + ' ' + d.deal_summary + ' ' + d.deal_type + ' ' + d.rent_range + ' ' + (d.details || '')).toLowerCase();
+      if (!haystack.includes(query)) return false;
+    }
+    return true;
+  });
+
+  var subject = 'Austin Apartment Deals (' + filtered.length + ' results) - DealsOnRent';
+  var body = 'Austin Apartment Deal Finder Results\n';
+  body += '=====================================\n';
+  body += filtered.length + ' deals found\n\n';
+
+  filtered.forEach(function(d, i) {
+    body += (i + 1) + '. ' + d.name + ' (' + d.neighborhood + ')\n';
+    body += '   Rent: ' + d.rent_range + '\n';
+    body += '   Deal: ' + d.deal_summary + '\n';
+    body += '   Savings: ' + d.savings_range + '\n';
+    body += '   Status: ' + d.availability + '\n';
+    body += '   Units: ' + d.unit_types.join(', ') + '\n';
+    body += '\n';
+  });
+
+  body += '---\n';
+  body += 'Found via DealsOnRent.com Deal Finder\n';
+  body += 'https://clawed100.github.io/dealsonrent/explorer.html\n';
+
+  var mailto = 'mailto:?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  window.location.href = mailto;
+}
+
+/* ===== COPY LINK ===== */
+function copyLink(btn) {
+  navigator.clipboard.writeText('https://clawed100.github.io/dealsonrent/explorer.html');
+  btn.textContent = 'Copied!';
+  setTimeout(function() { btn.textContent = 'Copy Link'; }, 2000);
+}
+
+/* ===== MOBILE MENU ===== */
+function toggleMobileMenu() {
+  var m = document.getElementById('mobileMenu');
+  var b = document.querySelector('.hamburger');
+  m.classList.toggle('active');
+  b.classList.toggle('active');
+  document.body.style.overflow = m.classList.contains('active') ? 'hidden' : '';
+}
+
+/* ===== KEYBOARD NAV ===== */
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    if (document.querySelector('.mobile-menu.active')) toggleMobileMenu();
+  }
+});
+
+/* ===== REVEAL ANIMATION (IntersectionObserver) ===== */
+var revealObs = new IntersectionObserver(function(entries) {
+  entries.forEach(function(el) {
+    if (el.isIntersecting) {
+      el.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.rv').forEach(function(el) { revealObs.observe(el); });
+
+/* ===== INIT ===== */
+loadDeals();
+</script>
+
+</body>
+</html>

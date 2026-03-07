@@ -1,0 +1,13 @@
+{
+  "name": "DealsOnRent",
+  "short_name": "DealsOnRent",
+  "description": "Find apartment deals with move-in specials, free months, and reduced deposits",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1db954",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

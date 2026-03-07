@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Renter's Move-In Playbook — DealsOnRent</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* === BASE VARIABLES — Basecamp Aesthetic v2 === */
+:root {
+  --white: #ffffff;
+  --text: #1d2d35;
+  --text-mid: #4a5f6f;
+  --text-light: #7a8fa3;
+  --text-faint: #9ba8b5;
+  --yellow: #ffd803;
+  --yellow-dark: #e6c200;
+  --green: #1db954;
+  --green-hover: #18a34a;
+  --border: #e2e8f0;
+  --border-light: #f0f4f8;
+  --bg-subtle: #f8fafc;
+  --shadow: 0 2px 8px rgba(0,0,0,.04);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,.06);
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--white);
+  color: var(--text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+  font-size: 17px;
+}
+a { color: var(--text); text-decoration: underline; }
+a:hover { color: var(--text); text-decoration-color: var(--yellow); text-decoration-thickness: 3px; }
+::selection { background: rgba(255,216,3,0.2); }
+.highlight {
+  background: linear-gradient(104deg, rgba(255,216,3,0) 0.9%, rgba(255,216,3,0.3) 2.4%, rgba(255,216,3,0.5) 5.8%, rgba(255,216,3,0.35) 93%, rgba(255,216,3,0.2) 96%, rgba(255,216,3,0) 98%);
+  padding: 0 4px; border-radius: 2px;
+}
+.handwritten { font-family: 'Caveat', cursive; font-weight: 600; }
+
+/* === NAV === */
+.nav { position: sticky; top: 0; z-index: 100; background: var(--white); border-bottom: 1px solid var(--border); padding: 0 24px; }
+.nav-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.nav-logo { font-size: 22px; font-weight: 900; color: var(--text); text-decoration: none; letter-spacing: -0.5px; position: relative; padding-bottom: 6px; }
+.nav-logo::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: var(--yellow); border-radius: 2px; }
+.nav-right { display: flex; gap: 32px; align-items: center; }
+.nav-right a { color: var(--text); font-size: 15px; font-weight: 600; text-decoration: none; }
+.nav-right a:hover { text-decoration-color: var(--yellow); }
+.btn-green {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--green); color: #fff;
+  padding: 11px 24px; border-radius: var(--radius-lg);
+  font-size: 15px; font-weight: 700;
+  border: none; cursor: pointer; text-decoration: none; transition: all .2s;
+  box-shadow: 0 2px 8px rgba(29,185,84,.15);
+}
+.btn-green:hover { background: var(--green-hover); color: #fff; text-decoration: none; box-shadow: 0 2px 12px rgba(29,185,84,.25); }
+.hamburger { display: none; background: none; border: none; cursor: pointer; padding: 8px; z-index: 101; }
+.hamburger span { display: block; width: 24px; height: 2.5px; background: var(--text); margin: 5px 0; border-radius: 2px; transition: all .3s; }
+.hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+.mobile-menu { display: none; position: fixed; inset: 0; background: var(--white); z-index: 98; padding: 80px 24px 24px; flex-direction: column; gap: 8px; overflow-y: auto; }
+.mobile-menu.active { display: flex; }
+.mobile-menu a { font-size: 22px; font-weight: 800; color: var(--text); text-decoration: none; padding: 16px 0; border-bottom: 1px solid var(--border); }
+
+/* === SUCCESS BANNER === */
+.success-banner {
+  background: var(--green);
+  color: #fff;
+  text-align: center;
+  padding: 14px 24px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+.success-banner svg { vertical-align: -2px; margin-right: 8px; }
+
+/* === PAGE LAYOUT === */
+.playbook-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 48px;
+  padding: 48px 24px 80px;
+}
+
+/* === SIDEBAR TOC === */
+.toc {
+  position: sticky;
+  top: 100px;
+  align-self: start;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+}
+.toc h3 {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--text-light);
+  margin-bottom: 16px;
+}
+.toc a {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-mid);
+  text-decoration: none;
+  padding: 10px 16px;
+  border-left: 3px solid var(--border);
+  transition: all .2s;
+  line-height: 1.4;
+}
+.toc a:hover {
+  color: var(--text);
+  border-left-color: var(--yellow);
+  background: rgba(255,216,3,0.05);
+}
+.toc a.active {
+  color: var(--text);
+  border-left-color: var(--green);
+  font-weight: 700;
+  background: rgba(29,185,84,0.04);
+}
+
+/* === MAIN CONTENT === */
+.playbook-main { min-width: 0; }
+
+.page-header {
+  margin-bottom: 48px;
+}
+.page-header .section-label {
+  font-family: 'Caveat', cursive;
+  font-size: 24px;
+  color: var(--text-mid);
+  margin-bottom: 8px;
+  display: block;
+  font-weight: 700;
+}
+.page-header h1 {
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 900;
+  letter-spacing: -1.2px;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+.page-header .subtitle {
+  font-size: 18px;
+  color: var(--text-mid);
+  max-width: 580px;
+  line-height: 1.75;
+  margin-bottom: 8px;
+}
+.page-header .updated {
+  font-size: 13px;
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+/* === MOBILE TOC === */
+.toc-mobile {
+  display: none;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 32px;
+}
+.toc-mobile h3 {
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+.toc-mobile a {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-mid);
+  text-decoration: none;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+.toc-mobile a:last-child { border-bottom: none; }
+.toc-mobile a:hover { color: var(--green); }
+
+/* === SECTIONS === */
+.pb-section {
+  margin-bottom: 64px;
+  scroll-margin-top: 100px;
+}
+.pb-section h2 {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+.pb-section .section-num {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--text-light);
+  margin-bottom: 8px;
+}
+.pb-section > p {
+  font-size: 16px;
+  color: var(--text-mid);
+  line-height: 1.75;
+  margin-bottom: 24px;
+}
+
+/* === SCRIPT CARDS === */
+.script-card {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  margin-bottom: 20px;
+}
+.script-card h3 {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.script-card h3 .script-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: var(--yellow);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 900;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+.script-card .script-text {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  font-size: 15px;
+  color: var(--text);
+  line-height: 1.8;
+  font-style: italic;
+  position: relative;
+}
+.script-card .script-text::before {
+  content: '\201C';
+  font-size: 48px;
+  font-family: Georgia, serif;
+  color: var(--yellow);
+  position: absolute;
+  top: 4px;
+  left: 12px;
+  line-height: 1;
+}
+.script-card .script-text p {
+  padding-left: 28px;
+}
+
+/* === CALLOUT BOX === */
+.callout {
+  background: linear-gradient(135deg, rgba(255,216,3,0.12) 0%, rgba(255,216,3,0.06) 100%);
+  border: 2px solid rgba(255,216,3,0.35);
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  margin: 28px 0;
+}
+.callout-title {
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--text);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.callout p {
+  font-size: 15px;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+/* === CHECKLIST === */
+.checklist {
+  list-style: none;
+  padding: 0;
+  counter-reset: check;
+}
+.checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+}
+.checklist li:last-child { border-bottom: none; }
+.checklist input[type="checkbox"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--border);
+  border-radius: 5px;
+  flex-shrink: 0;
+  cursor: pointer;
+  position: relative;
+  margin-top: 2px;
+  transition: all .2s;
+  background: var(--white);
+}
+.checklist input[type="checkbox"]:checked {
+  background: var(--green);
+  border-color: var(--green);
+}
+.checklist input[type="checkbox"]:checked::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 2px;
+  width: 6px;
+  height: 11px;
+  border: solid #fff;
+  border-width: 0 2.5px 2.5px 0;
+  transform: rotate(45deg);
+}
+.checklist .fee-range {
+  color: var(--text-light);
+  font-size: 13px;
+  font-weight: 600;
+}
+.checklist li.checked .fee-label {
+  text-decoration: line-through;
+  color: var(--text-light);
+}
+
+/* === WORKSHEET === */
+.worksheet-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 24px 0;
+}
+.worksheet {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+.worksheet th, .worksheet td {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 14px;
+  border-bottom: 1px solid var(--border);
+}
+.worksheet thead th {
+  background: var(--bg-subtle);
+  font-weight: 800;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-light);
+  border-bottom: 2px solid var(--border);
+}
+.worksheet thead th:not(:first-child) {
+  text-align: center;
+}
+.worksheet td:first-child {
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+}
+.worksheet td:not(:first-child) {
+  text-align: center;
+}
+.worksheet input {
+  width: 100%;
+  max-width: 120px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-family: inherit;
+  font-size: 14px;
+  text-align: right;
+  background: var(--white);
+  color: var(--text);
+  transition: border-color .2s;
+}
+.worksheet input:focus {
+  outline: none;
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(29,185,84,0.1);
+}
+.worksheet .total-row {
+  background: rgba(29,185,84,0.04);
+  font-weight: 800;
+}
+.worksheet .total-row td {
+  border-bottom: 2px solid var(--green);
+  color: var(--green);
+  font-size: 15px;
+}
+.worksheet .total-value {
+  font-weight: 900;
+  font-size: 16px;
+  color: var(--green);
+}
+.btn-print {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--white);
+  color: var(--text);
+  padding: 12px 24px;
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  font-weight: 700;
+  border: 2px solid var(--border);
+  cursor: pointer;
+  text-decoration: none;
+  transition: all .2s;
+  margin-top: 16px;
+}
+.btn-print:hover {
+  border-color: var(--yellow);
+  background: rgba(255,216,3,0.05);
+}
+
+/* === DEAL CARDS === */
+.deal-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  margin-bottom: 20px;
+  transition: all .2s;
+}
+.deal-card:hover {
+  border-color: var(--yellow);
+  box-shadow: var(--shadow-lg);
+}
+.deal-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.deal-card h3 {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+.deal-card .deal-neighborhood {
+  font-size: 13px;
+  color: var(--text-light);
+  font-weight: 600;
+}
+.deal-card .deal-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.deal-tag-move_in_special { background: rgba(29,185,84,0.1); color: var(--green); }
+.deal-tag-free_months { background: rgba(37,99,235,0.1); color: #2563eb; }
+.deal-tag-reduced_deposit { background: rgba(168,85,247,0.1); color: #7c3aed; }
+.deal-tag-waived_fees { background: rgba(245,158,11,0.1); color: #d97706; }
+.deal-tag-rate_lock { background: rgba(236,72,153,0.1); color: #db2777; }
+.deal-tag-look_and_lease { background: rgba(20,184,166,0.1); color: #0d9488; }
+.deal-card .deal-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.deal-card .deal-detail {
+  font-size: 14px;
+  color: var(--text-mid);
+}
+.deal-card .deal-detail strong {
+  color: var(--text);
+}
+.deal-card .deal-summary-text {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--green);
+  margin-bottom: 16px;
+}
+.deal-insider {
+  background: linear-gradient(135deg, rgba(255,216,3,0.12) 0%, rgba(255,216,3,0.06) 100%);
+  border: 1px solid rgba(255,216,3,0.3);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 12px;
+}
+.deal-insider .insider-label {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+.deal-insider p {
+  font-size: 14px;
+  color: var(--text-mid);
+  line-height: 1.6;
+}
+.deal-wts {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.deal-wts .wts-label {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--green);
+  margin-bottom: 4px;
+}
+.deal-wts p {
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.6;
+  font-style: italic;
+}
+.deal-card .btn-deal {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--green);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all .2s;
+}
+.deal-card .btn-deal:hover {
+  background: var(--green-hover);
+  color: #fff;
+  text-decoration: none;
+}
+
+/* === TIMING SECTION === */
+.timing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.timing-card {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+.timing-card h3 {
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.timing-card p {
+  font-size: 14px;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+/* === CALENDAR VISUAL === */
+.calendar-visual {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 4px;
+  margin: 32px 0;
+}
+.cal-month {
+  text-align: center;
+  padding: 12px 4px;
+  border-radius: var(--radius);
+  font-size: 12px;
+  font-weight: 700;
+  transition: all .2s;
+}
+.cal-month .month-name {
+  display: block;
+  margin-bottom: 4px;
+}
+.cal-month .month-rating {
+  font-size: 10px;
+  font-weight: 600;
+}
+.cal-best {
+  background: rgba(29,185,84,0.15);
+  color: var(--green);
+  border: 1px solid rgba(29,185,84,0.3);
+}
+.cal-good {
+  background: rgba(255,216,3,0.15);
+  color: var(--text);
+  border: 1px solid rgba(255,216,3,0.3);
+}
+.cal-avg {
+  background: var(--bg-subtle);
+  color: var(--text-mid);
+  border: 1px solid var(--border);
+}
+.cal-worst {
+  background: rgba(239,68,68,0.08);
+  color: #dc2626;
+  border: 1px solid rgba(239,68,68,0.2);
+}
+
+/* === SUMMARY SECTION === */
+.summary-steps {
+  list-style: none;
+  padding: 0;
+  counter-reset: step;
+}
+.summary-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text);
+}
+.summary-steps li:last-child { border-bottom: none; }
+.summary-steps .step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: var(--green);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 900;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* === FINAL CALLOUT === */
+.final-callout {
+  background: linear-gradient(135deg, rgba(29,185,84,0.08) 0%, rgba(255,216,3,0.08) 100%);
+  border: 2px solid rgba(29,185,84,0.25);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  text-align: center;
+  margin-top: 32px;
+}
+.final-callout p {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* === FOOTER === */
+.footer { border-top: 1px solid var(--border); padding: 40px 24px; text-align: center; background: var(--white); }
+.foot-links { display: flex; justify-content: center; gap: 28px; margin-bottom: 16px; flex-wrap: wrap; }
+.foot-links a { color: var(--text-mid); font-size: 14px; text-decoration: none; font-weight: 500; }
+.foot-links a:hover { color: var(--text); }
+.foot-copy { font-size: 13px; color: var(--text-light); }
+
+/* === DARK MODE === */
+@media(prefers-color-scheme:dark){
+  :root{--white:#0f1419;--text:#e7e9ea;--text-mid:#9ba8b5;--text-light:#6b7d8d;--text-faint:#4a5f6f;--border:#2f3336;--border-light:#1a1f23;--bg-subtle:#181c20;--shadow:0 2px 8px rgba(0,0,0,.2);--shadow-lg:0 8px 24px rgba(0,0,0,.3)}
+  .script-card .script-text { background: #181c20; }
+  .worksheet input { background: #181c20; color: var(--text); }
+  .checklist input[type="checkbox"] { background: #181c20; }
+  .deal-card { background: #181c20; }
+}
+
+/* === PRINT STYLES === */
+@media print {
+  .nav, .success-banner, .toc, .toc-mobile, .hamburger, .mobile-menu, .btn-deal, .btn-print, .footer { display: none !important; }
+  .playbook-layout { display: block; padding: 0; }
+  .playbook-main { max-width: 100%; }
+  body { font-size: 12pt; color: #000; background: #fff; }
+  .pb-section { break-inside: avoid; page-break-inside: avoid; margin-bottom: 32px; }
+  .script-card, .deal-card, .callout, .timing-card { break-inside: avoid; border: 1px solid #ccc; }
+  .worksheet { min-width: auto; }
+  .worksheet input { border: 1px solid #ccc; }
+  h1 { font-size: 28pt; }
+  h2 { font-size: 18pt; }
+}
+
+/* === RESPONSIVE === */
+@media(max-width:768px){
+  .hamburger { display: block; }
+  .nav-right a:not(.btn-green) { display: none; }
+  .nav-right .btn-green { padding: 8px 16px; font-size: 13px; }
+  .playbook-layout {
+    display: block;
+    padding: 24px 16px 60px;
+  }
+  .toc { display: none; }
+  .toc-mobile { display: block; }
+  .page-header h1 { font-size: 32px; }
+  .timing-grid { grid-template-columns: 1fr; }
+  .calendar-visual { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .cal-month { padding: 10px 4px; }
+  .deal-card-header { flex-direction: column; }
+  .deal-card .deal-details { grid-template-columns: 1fr; }
+  .worksheet { min-width: 540px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">DealsOnRent</a>
+    <div class="nav-right">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="calculator.html">Calculator</a>
+      <a class="btn-green" href="explorer.html">Browse Deals</a>
+      <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="toggleMobileMenu()">Home</a>
+  <a href="explorer.html" onclick="toggleMobileMenu()">Explorer</a>
+  <a href="calculator.html" onclick="toggleMobileMenu()">Calculator</a>
+  <a class="btn-green" href="explorer.html" onclick="toggleMobileMenu()">Browse Deals</a>
+</div>
+
+<!-- SUCCESS BANNER -->
+<div class="success-banner">
+  <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#fff"/><path d="M6 10l3 3 5-6" stroke="#1db954" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  Playbook Unlocked &mdash; Bookmark this page for future access
+</div>
+
+<!-- MAIN LAYOUT -->
+<div class="playbook-layout">
+
+  <!-- SIDEBAR TOC (Desktop) -->
+  <aside class="toc" id="toc">
+    <h3>Contents</h3>
+    <a href="#scripts" data-section="scripts">Call Scripts</a>
+    <a href="#fees" data-section="fees">Hidden Fees Checklist</a>
+    <a href="#worksheet" data-section="worksheet">Move-In Cost Worksheet</a>
+    <a href="#top10" data-section="top10">Top 10 Deals This Week</a>
+    <a href="#timing" data-section="timing">Best Times to Negotiate</a>
+    <a href="#talking-points" data-section="talking-points">Property Talking Points</a>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="playbook-main">
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+      <span class="section-label">Your playbook</span>
+      <h1>Renter's Move-In Playbook</h1>
+      <p class="subtitle">Everything you need to negotiate your next apartment and avoid hidden fees.</p>
+      <p class="updated">Last updated: March 2026</p>
+    </div>
+
+    <!-- MOBILE TOC -->
+    <div class="toc-mobile">
+      <h3>Table of Contents</h3>
+      <a href="#scripts">Call Scripts</a>
+      <a href="#fees">Hidden Fees Checklist</a>
+      <a href="#worksheet">Move-In Cost Worksheet</a>
+      <a href="#top10">Top 10 Deals This Week</a>
+      <a href="#timing">Best Times to Negotiate</a>
+      <a href="#talking-points">Property Talking Points</a>
+    </div>
+
+    <!-- SECTION 1: CALL SCRIPTS -->
+    <section class="pb-section" id="scripts">
+      <span class="section-num">Section 1</span>
+      <h2>Word-for-Word Call Scripts</h2>
+      <p>Use these scripts verbatim when you call leasing offices. They're designed to sound natural, build rapport, and get you the best possible deal.</p>
+
+      <div class="script-card">
+        <h3><span class="script-letter">A</span> Initial Inquiry Call</h3>
+        <div class="script-text">
+          <p>Hi, I'm looking at [unit type] apartments and saw your listing. I had a few questions. Are there any move-in specials or concessions available right now? ... What about the application fee &mdash; is that negotiable if I apply today? ... Great, and what's the deposit situation? ... I'm also looking at [competitor nearby], so I'm comparing options. Is there any flexibility on the monthly rate for a [12/14]-month lease?</p>
+        </div>
+      </div>
+
+      <div class="script-card">
+        <h3><span class="script-letter">B</span> Negotiating Rent Down</h3>
+        <div class="script-text">
+          <p>I really like this unit and I'm ready to sign, but I want to be upfront &mdash; I've seen comparable [unit type] units in [neighborhood] for $[X less]/month. I'd love to make this work. Is there any room to adjust the rate, or could we look at a longer lease term for a lower monthly?</p>
+        </div>
+      </div>
+
+      <div class="script-card">
+        <h3><span class="script-letter">C</span> Asking for Move-In Specials</h3>
+        <div class="script-text">
+          <p>Before I sign, I want to make sure I'm getting the best available deal. Are there any current promotions I should know about? Free months, reduced deposit, waived fees? I noticed [competitor] is offering [specific deal]. Can you match or come close?</p>
+        </div>
+      </div>
+
+      <div class="script-card">
+        <h3><span class="script-letter">D</span> Fee Negotiation</h3>
+        <div class="script-text">
+          <p>I noticed there's a $[X] admin fee and a $[X] amenity fee. Are those standard or is there flexibility? I'm ready to sign today if we can work something out on the fees.</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <div class="callout-title"><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.5 5.5L18 8.5l-4 4 1 5.5-5-3-5 3 1-5.5-4-4 5.5-1L10 2z" fill="#ffd803"/></svg> Pro Tip</div>
+        <p>Call Tuesday&ndash;Thursday between 10am&ndash;2pm. Property managers are less busy and more willing to negotiate.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 2: HIDDEN FEES CHECKLIST -->
+    <section class="pb-section" id="fees">
+      <span class="section-num">Section 2</span>
+      <h2>Hidden Fees Checklist</h2>
+      <p>Ask about every single one of these before signing. Most renters miss 3&ndash;5 of these fees, which can add $100&ndash;$300/month to your actual cost.</p>
+
+      <ul class="checklist" id="feeChecklist">
+        <li><input type="checkbox" data-fee="1"><div><span class="fee-label">Application fee</span> <span class="fee-range">($50&ndash;$100 typical)</span></div></li>
+        <li><input type="checkbox" data-fee="2"><div><span class="fee-label">Admin/processing fee</span> <span class="fee-range">($100&ndash;$350)</span></div></li>
+        <li><input type="checkbox" data-fee="3"><div><span class="fee-label">Pet deposit</span> <span class="fee-range">(often $200&ndash;$500 per pet)</span></div></li>
+        <li><input type="checkbox" data-fee="4"><div><span class="fee-label">Monthly pet rent</span> <span class="fee-range">($25&ndash;$75/mo)</span></div></li>
+        <li><input type="checkbox" data-fee="5"><div><span class="fee-label">Parking fee</span> <span class="fee-range">($50&ndash;$150/mo &mdash; sometimes negotiable)</span></div></li>
+        <li><input type="checkbox" data-fee="6"><div><span class="fee-label">Valet trash fee</span> <span class="fee-range">($25&ndash;$40/mo &mdash; sometimes avoidable)</span></div></li>
+        <li><input type="checkbox" data-fee="7"><div><span class="fee-label">Common area/amenity fee</span> <span class="fee-range">($15&ndash;$50/mo)</span></div></li>
+        <li><input type="checkbox" data-fee="8"><div><span class="fee-label">Pest control fee</span> <span class="fee-range">($5&ndash;$15/mo)</span></div></li>
+        <li><input type="checkbox" data-fee="9"><div><span class="fee-label">Water/sewer/trash (RUBS billing)</span> <span class="fee-range">($30&ndash;$80/mo)</span></div></li>
+        <li><input type="checkbox" data-fee="10"><div><span class="fee-label">Internet/cable package</span> <span class="fee-range">(sometimes mandatory $50&ndash;$100/mo)</span></div></li>
+        <li><input type="checkbox" data-fee="11"><div><span class="fee-label">Short-term lease premium</span> <span class="fee-range">($100&ndash;$300+/mo for under 12 months)</span></div></li>
+        <li><input type="checkbox" data-fee="12"><div><span class="fee-label">Early move-in fee</span> <span class="fee-range">($100&ndash;$250)</span></div></li>
+        <li><input type="checkbox" data-fee="13"><div><span class="fee-label">Move-in cleaning fee</span> <span class="fee-range">($100&ndash;$200)</span></div></li>
+        <li><input type="checkbox" data-fee="14"><div><span class="fee-label">Key/fob replacement deposit</span> <span class="fee-range">($25&ndash;$100)</span></div></li>
+        <li><input type="checkbox" data-fee="15"><div><span class="fee-label">Renter's insurance requirement</span> <span class="fee-range">($15&ndash;$30/mo)</span></div></li>
+        <li><input type="checkbox" data-fee="16"><div><span class="fee-label">Lease break fee</span> <span class="fee-range">(typically 2 months rent)</span></div></li>
+        <li><input type="checkbox" data-fee="17"><div><span class="fee-label">Notice-to-vacate fee</span> <span class="fee-range">($100&ndash;$200 if not given 60 days)</span></div></li>
+        <li><input type="checkbox" data-fee="18"><div><span class="fee-label">Utility transfer/setup fee</span> <span class="fee-range">($50&ndash;$150)</span></div></li>
+        <li><input type="checkbox" data-fee="19"><div><span class="fee-label">Garage/storage unit fee</span> <span class="fee-range">($50&ndash;$200/mo)</span></div></li>
+        <li><input type="checkbox" data-fee="20"><div><span class="fee-label">Guest parking restrictions</span> <span class="fee-range">(some charge for guest passes)</span></div></li>
+        <li><input type="checkbox" data-fee="21"><div><span class="fee-label">Balcony/patio usage restrictions</span> <span class="fee-range">(some charge extra)</span></div></li>
+        <li><input type="checkbox" data-fee="22"><div><span class="fee-label">Late rent fee structure</span> <span class="fee-range">(grace period? flat fee or percentage?)</span></div></li>
+        <li><input type="checkbox" data-fee="23"><div><span class="fee-label">Lease renewal increase cap</span> <span class="fee-range">(ask what typical increases are)</span></div></li>
+      </ul>
+
+      <div class="callout">
+        <div class="callout-title"><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.5 5.5L18 8.5l-4 4 1 5.5-5-3-5 3 1-5.5-4-4 5.5-1L10 2z" fill="#ffd803"/></svg> Pro Tip</div>
+        <p>Ask the leasing agent: "Can you give me a complete breakdown of ALL monthly charges beyond base rent?" Get it in writing before signing.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: MOVE-IN COST WORKSHEET -->
+    <section class="pb-section" id="worksheet">
+      <span class="section-num">Section 3</span>
+      <h2>Move-In Cost Worksheet</h2>
+      <p>Compare up to 3 apartments side by side. Fill in each cost and the totals calculate automatically.</p>
+
+      <div class="worksheet-wrap">
+        <table class="worksheet" id="worksheetTable">
+          <thead>
+            <tr>
+              <th>Cost Item</th>
+              <th>Apartment A</th>
+              <th>Apartment B</th>
+              <th>Apartment C</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monthly rent</td>
+              <td><input type="number" data-col="a" data-row="rent" placeholder="$0"></td>
+              <td><input type="number" data-col="b" data-row="rent" placeholder="$0"></td>
+              <td><input type="number" data-col="c" data-row="rent" placeholder="$0"></td>
+            </tr>
+            <tr>
+              <td>Security deposit</td>
+              <td><input type="number" data-col="a" data-row="deposit" placeholder="$0"></td>
+              <td><input type="number" data-col="b" data-row="deposit" placeholder="$0"></td>
+              <td><input type="number" data-col="c" data-row="deposit" placeholder="$0"></td>
+            </tr>
+            <tr>
+              <td>First month</td>
+              <td><input type="number" data-col="a" data-row="first" placeholder="$0"></td>
+              <td><input type="number" data-col="b" data-row="first" placeholder="$0"></td>
+              <td><input type="number" data-col="c" data-row="first" placeholder="$0"></td>
+            </tr>
+            <tr>
+              <td>Last month (if required)</td>
+              <td><input type="number" data-col="a" data-row="last" placeholder="$0"></td>
+              <td><input type="number" data-col="b" data-row="last" placeholder="$0"></td>
+              <td><input type="number" data-col="c" data-row="last" placeholder="$0"></td>
+            </tr>
+            <tr>
+              <td>Application fee</td>
+              <td><input type="number" data-col="a" data-row="appfee" placeholder="$0"></td>
+              <td><input type="number" data-col="b" data-row="appfee" placeholder="$0"></td>
+              <td><input type="number" data-col="c" data-row="appfee" placeholder="$0"></td>
+            </tr>
+            <tr>
+              <td>Admin fee</td>
+              <td><input type="number" data-col="a" data-row="admin" placeholder="$0"></td>
+              <td><input type="number" data-col="b" data-row="admin" placeholder="$0"></td>
+              <td><input type="number" data-col="c" data-row="admin" placeholder="$0"></td>
+            </tr>
+            <tr>
+              <td>Pet deposit</td>
+              <td><input type="number" data-col="a" data-row="petdep" placeholder="$0"></td>
+              <td><input type="number" data-col="b" data-row="petdep" placeholder="$0"></td>
+              <td><input type="number" data-col="c" data-row="petdep" placeholder="$0"></td>
+            </tr>
+            <tr>
+              <td>Monthly pet rent</td>
+              <td><input type="number" data-col="a" data-row="petrent" placeholder="$0"></td>
+              <td><input type="number" data-col="b" data-row="petrent" placeholder="$0"></td>
+              <td><input type="number" data-col="c" data-row="petrent" placeholder="$0"></td>
+            </tr>
+            <tr>
+              <td>Parking (monthly)</td>
+              <td><input type="number" data-col="a" data-row="parking" placeholder="$0"></td>
+              <td><input type="number" data-col="b" data-row="parking" placeholder="$0"></td>
+              <td><input type="number" data-col="c" data-row="parking" placeholder="$0"></td>
+            </tr>
+            <tr>
+              <td>Other monthly fees</td>
+              <td><input type="number" data-col="a" data-row="other" placeholder="$0"></td>
+              <td><input type="number" data-col="b" data-row="other" placeholder="$0"></td>
+              <td><input type="number" data-col="c" data-row="other" placeholder="$0"></td>
+            </tr>
+            <tr class="total-row">
+              <td>Move-in total</td>
+              <td class="total-value" id="movein-a">$0</td>
+              <td class="total-value" id="movein-b">$0</td>
+              <td class="total-value" id="movein-c">$0</td>
+            </tr>
+            <tr class="total-row">
+              <td>True monthly cost</td>
+              <td class="total-value" id="monthly-a">$0</td>
+              <td class="total-value" id="monthly-b">$0</td>
+              <td class="total-value" id="monthly-c">$0</td>
+            </tr>
+            <tr class="total-row">
+              <td>12-month total</td>
+              <td class="total-value" id="annual-a">$0</td>
+              <td class="total-value" id="annual-b">$0</td>
+              <td class="total-value" id="annual-c">$0</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <button class="btn-print" onclick="window.print()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        Print Worksheet
+      </button>
+    </section>
+
+    <!-- SECTION 4: TOP 10 DEALS -->
+    <section class="pb-section" id="top10">
+      <span class="section-num">Section 4</span>
+      <h2>Top 10 Deals This Week</h2>
+      <p>Curated from our database of active deals. Currently featuring Austin, TX — more cities coming soon. Each one includes an insider negotiation angle you won't find anywhere else.</p>
+
+      <div id="dealsContainer">
+        <p style="color:var(--text-light);font-style:italic;padding:40px 0;text-align:center;">Loading deals...</p>
+      </div>
+    </section>
+
+    <!-- SECTION 5: BEST TIMES TO NEGOTIATE -->
+    <section class="pb-section" id="timing">
+      <span class="section-num">Section 5</span>
+      <h2>Best Times to Negotiate</h2>
+      <p>Timing is one of the most overlooked factors in getting a great deal. Here's when to strike.</p>
+
+      <div class="timing-grid">
+        <div class="timing-card">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Best Months</h3>
+          <p><strong>November&ndash;February</strong> is the slow season. Fewer people are moving, which means more vacancies and bigger concessions. This is when you'll find the most aggressive move-in specials.</p>
+        </div>
+        <div class="timing-card">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Best Days</h3>
+          <p><strong>Tuesday&ndash;Thursday</strong> is when leasing agents are least busy. They have more time to talk, more flexibility to negotiate, and fewer competing applicants.</p>
+        </div>
+        <div class="timing-card">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M4.93 19.07l1.41-1.41"/><path d="M17.66 6.34l1.41-1.41"/></svg> Best Time of Day</h3>
+          <p><strong>10am&ndash;2pm</strong> is the sweet spot. After the morning rush but before afternoon tours. Leasing agents are settled in and more receptive to conversations.</p>
+        </div>
+        <div class="timing-card">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.66 0 3-4.03 3-9s-1.34-9-3-9m0 18c-1.66 0-3-4.03-3-9s1.34-9 3-9"/></svg> Mid-Month Starts</h3>
+          <p><strong>Mid-month start dates</strong> often get better deals. Units sitting empty cost the property money every day, so they're more likely to offer concessions to fill a mid-month gap.</p>
+        </div>
+        <div class="timing-card">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg> End of Month</h3>
+          <p>Property managers often have <strong>occupancy targets</strong> to hit. The last week of the month can yield surprise deals as they scramble to fill units before reporting numbers.</p>
+        </div>
+        <div class="timing-card">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12l3 3 5-5"/></svg> Year-End</h3>
+          <p><strong>December/January</strong> leases often come with 1&ndash;2 months free. Nobody wants to move during the holidays, which means the best concessions of the year.</p>
+        </div>
+      </div>
+
+      <h3 style="font-size:18px;font-weight:800;margin-bottom:16px;">Negotiation Calendar: Best vs. Worst Months</h3>
+      <div class="calendar-visual">
+        <div class="cal-month cal-best"><span class="month-name">Jan</span><span class="month-rating">Best</span></div>
+        <div class="cal-month cal-best"><span class="month-name">Feb</span><span class="month-rating">Best</span></div>
+        <div class="cal-month cal-good"><span class="month-name">Mar</span><span class="month-rating">Good</span></div>
+        <div class="cal-month cal-avg"><span class="month-name">Apr</span><span class="month-rating">Average</span></div>
+        <div class="cal-month cal-worst"><span class="month-name">May</span><span class="month-rating">Worst</span></div>
+        <div class="cal-month cal-worst"><span class="month-name">Jun</span><span class="month-rating">Worst</span></div>
+        <div class="cal-month cal-worst"><span class="month-name">Jul</span><span class="month-rating">Worst</span></div>
+        <div class="cal-month cal-avg"><span class="month-name">Aug</span><span class="month-rating">Average</span></div>
+        <div class="cal-month cal-avg"><span class="month-name">Sep</span><span class="month-rating">Average</span></div>
+        <div class="cal-month cal-good"><span class="month-name">Oct</span><span class="month-rating">Good</span></div>
+        <div class="cal-month cal-best"><span class="month-name">Nov</span><span class="month-rating">Best</span></div>
+        <div class="cal-month cal-best"><span class="month-name">Dec</span><span class="month-rating">Best</span></div>
+      </div>
+      <p style="font-size:13px;color:var(--text-light);text-align:center;margin-top:12px;"><strong style="color:var(--green);">Green</strong> = Best for deals &nbsp;&nbsp; <strong style="color:var(--text);">Yellow</strong> = Good &nbsp;&nbsp; <strong style="color:var(--text-mid);">Gray</strong> = Average &nbsp;&nbsp; <strong style="color:#dc2626;">Red</strong> = Worst (peak season)</p>
+    </section>
+
+    <!-- SECTION 6: PROPERTY TALKING POINTS -->
+    <section class="pb-section" id="talking-points">
+      <span class="section-num">Section 6</span>
+      <h2>Property-Specific Talking Points</h2>
+      <p>Here's how to tie everything together into a winning negotiation strategy.</p>
+
+      <ul class="summary-steps">
+        <li><span class="step-num">1</span><div><strong>Use the scripts from Section 1.</strong> Pick the script that matches your situation. Customize the bracketed parts with real details about the property you're targeting.</div></li>
+        <li><span class="step-num">2</span><div><strong>Reference the hidden fees from Section 2.</strong> Go through the checklist before every tour. Ask about each fee upfront so there are no surprises.</div></li>
+        <li><span class="step-num">3</span><div><strong>Compare using the worksheet from Section 3.</strong> Fill in the numbers for your top 3 choices. The true monthly cost tells you which apartment actually saves you money.</div></li>
+        <li><span class="step-num">4</span><div><strong>Target the deals from Section 4.</strong> Start with the top 10 list. Use the insider notes and "What to Say" angles to negotiate from a position of knowledge.</div></li>
+        <li><span class="step-num">5</span><div><strong>Time your search using Section 5.</strong> If you have flexibility on when to move, aim for November&ndash;February. If not, use the day-of-week and time-of-day tips to maximize your odds.</div></li>
+        <li><span class="step-num">6</span><div><strong>Call with confidence.</strong> You now know more about apartment pricing, fees, and negotiation than 95% of renters. Use that knowledge.</div></li>
+      </ul>
+
+      <div class="final-callout">
+        <p>Remember: The worst they can say is no. Apartment leasing is a negotiation &mdash; they expect you to ask. The renters who save the most are the ones who simply ask.</p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="foot-links">
+    <a href="about.html">About</a>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="eula.html">EULA</a>
+    <a href="mailto:support@dealsonrent.com">Contact</a>
+  </div>
+  <p class="foot-copy">&copy; 2026 DealsOnRent. All rights reserved.</p>
+</footer>
+
+<script>
+/* === Mobile Menu === */
+function toggleMobileMenu() {
+  var m = document.getElementById('mobileMenu');
+  var b = document.querySelector('.hamburger');
+  m.classList.toggle('active');
+  b.classList.toggle('active');
+  document.body.style.overflow = m.classList.contains('active') ? 'hidden' : '';
+}
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape' && document.querySelector('.mobile-menu.active')) toggleMobileMenu();
+});
+
+/* === Worksheet Auto-Calculation === */
+(function() {
+  var table = document.getElementById('worksheetTable');
+  if (!table) return;
+  var inputs = table.querySelectorAll('input[type="number"]');
+
+  function calc() {
+    var cols = { a: {}, b: {}, c: {} };
+    inputs.forEach(function(inp) {
+      var col = inp.getAttribute('data-col');
+      var row = inp.getAttribute('data-row');
+      cols[col][row] = parseFloat(inp.value) || 0;
+    });
+
+    ['a', 'b', 'c'].forEach(function(col) {
+      var d = cols[col];
+      // Move-in total = deposit + first month + last month + app fee + admin fee + pet deposit
+      var movein = (d.deposit || 0) + (d.first || 0) + (d.last || 0) + (d.appfee || 0) + (d.admin || 0) + (d.petdep || 0);
+      // True monthly cost = rent + pet rent + parking + other monthly fees
+      var monthly = (d.rent || 0) + (d.petrent || 0) + (d.parking || 0) + (d.other || 0);
+      // 12-month total = move-in total + (true monthly * 12)
+      var annual = movein + (monthly * 12);
+
+      document.getElementById('movein-' + col).textContent = '$' + movein.toLocaleString();
+      document.getElementById('monthly-' + col).textContent = '$' + monthly.toLocaleString();
+      document.getElementById('annual-' + col).textContent = '$' + annual.toLocaleString();
+    });
+  }
+
+  inputs.forEach(function(inp) {
+    inp.addEventListener('input', calc);
+  });
+})();
+
+/* === Checklist LocalStorage Persistence === */
+(function() {
+  var KEY = 'dor_playbook_checklist';
+  var checkboxes = document.querySelectorAll('#feeChecklist input[type="checkbox"]');
+  if (!checkboxes.length) return;
+
+  // Load saved state
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e) {}
+
+  checkboxes.forEach(function(cb) {
+    var id = cb.getAttribute('data-fee');
+    if (saved[id]) {
+      cb.checked = true;
+      cb.closest('li').classList.add('checked');
+    }
+    cb.addEventListener('change', function() {
+      var li = cb.closest('li');
+      if (cb.checked) {
+        li.classList.add('checked');
+      } else {
+        li.classList.remove('checked');
+      }
+      // Save all states
+      var state = {};
+      checkboxes.forEach(function(c) {
+        state[c.getAttribute('data-fee')] = c.checked;
+      });
+      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {}
+    });
+  });
+})();
+
+/* === TOC Active Section Highlight === */
+(function() {
+  var sections = document.querySelectorAll('.pb-section');
+  var tocLinks = document.querySelectorAll('.toc a');
+  if (!sections.length || !tocLinks.length) return;
+
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        var id = entry.target.getAttribute('id');
+        tocLinks.forEach(function(link) {
+          link.classList.toggle('active', link.getAttribute('data-section') === id);
+        });
+      }
+    });
+  }, { rootMargin: '-100px 0px -60% 0px', threshold: 0 });
+
+  sections.forEach(function(s) { observer.observe(s); });
+})();
+
+/* === Load Top 10 Deals === */
+(function() {
+  var container = document.getElementById('dealsContainer');
+  if (!container) return;
+
+  var WHAT_TO_SAY = {
+    move_in_special: "Ask if they can extend the free weeks or reduce the deposit on top of the current special.",
+    free_months: "Ask if the free month can be applied to the first month to lower your move-in costs.",
+    reduced_deposit: "Ask if the deposit can be waived entirely for tenants with good credit (700+).",
+    waived_fees: "Ask what other fees can be waived \u2014 admin fees and amenity fees are often negotiable.",
+    rate_lock: "Ask if the locked rate can be applied to a shorter lease term if you\u2019re not sure about length.",
+    look_and_lease: "Ask if the look-and-lease discount stacks with any other current promotions."
+  };
+
+  var TYPE_LABELS = {
+    move_in_special: "Move-In Special",
+    free_months: "Free Months",
+    reduced_deposit: "Reduced Deposit",
+    waived_fees: "Waived Fees",
+    rate_lock: "Rate Lock",
+    look_and_lease: "Look & Lease"
+  };
+
+  fetch('/data/deals.json')
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+      var deals = (data.deals || []).slice(0, 10);
+      if (!deals.length) {
+        container.innerHTML = '<p style="color:var(--text-light);text-align:center;padding:40px 0;">No deals available right now. Check back soon.</p>';
+        return;
+      }
+
+      var html = '';
+      deals.forEach(function(deal, i) {
+        var tagClass = 'deal-tag-' + (deal.deal_type || 'move_in_special');
+        var typeLabel = TYPE_LABELS[deal.deal_type] || deal.deal_type;
+        var wts = WHAT_TO_SAY[deal.deal_type] || "Ask if there are any additional promotions or concessions available.";
+
+        html += '<div class="deal-card">';
+        html += '<div class="deal-card-header">';
+        html += '<div><h3>' + (i + 1) + '. ' + (deal.name || 'Apartment') + '</h3>';
+        html += '<span class="deal-neighborhood">' + (deal.neighborhood || '') + ' &mdash; ' + (deal.address || '') + '</span></div>';
+        html += '<span class="deal-tag ' + tagClass + '">' + typeLabel + '</span>';
+        html += '</div>';
+
+        html += '<div class="deal-details">';
+        html += '<div class="deal-detail"><strong>Rent:</strong> ' + (deal.rent_range || 'Contact') + '</div>';
+        html += '<div class="deal-detail"><strong>Savings:</strong> ' + (deal.savings_range || 'Varies') + '</div>';
+        html += '</div>';
+
+        html += '<div class="deal-summary-text">' + (deal.deal_summary || '') + '</div>';
+
+        if (deal.notes || deal.details) {
+          html += '<div class="deal-insider">';
+          html += '<div class="insider-label">Insider Note</div>';
+          html += '<p>' + (deal.notes || deal.details) + '</p>';
+          html += '</div>';
+        }
+
+        html += '<div class="deal-wts">';
+        html += '<div class="wts-label">What to Say</div>';
+        html += '<p>' + wts + '</p>';
+        html += '</div>';
+
+        if (deal.url) {
+          html += '<a class="btn-deal" href="' + deal.url + '" target="_blank" rel="noopener">View Listing <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg></a>';
+        }
+
+        html += '</div>';
+      });
+
+      container.innerHTML = html;
+    })
+    .catch(function() {
+      container.innerHTML = '<p style="color:var(--text-light);text-align:center;padding:40px 0;">Could not load deals. Please refresh the page.</p>';
+    });
+})();
+</script>
+
+</body>
+</html>

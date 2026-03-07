@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — DealsOnRent</title>
+<meta name="description" content="About DealsOnRent. A free tool that curates apartment deals in Austin, TX — move-in specials, free months, reduced deposits, and more.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --white: #ffffff;
+  --text: #1d2d35;
+  --text-mid: #4a5f6f;
+  --text-light: #7a8fa3;
+  --text-faint: #9ba8b5;
+  --yellow: #ffd803;
+  --green: #1db954;
+  --green-hover: #18a34a;
+  --border: #e2e8f0;
+  --border-light: #f0f4f8;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--white);
+  color: var(--text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  font-size: 17px;
+}
+a { color: var(--text); text-decoration: underline; }
+a:hover { text-decoration-color: var(--yellow); text-decoration-thickness: 3px; }
+::selection { background: rgba(255,216,3,0.2); }
+.highlight {
+  background: linear-gradient(104deg, rgba(255,216,3,0) 0.9%, rgba(255,216,3,0.3) 2.4%, rgba(255,216,3,0.5) 5.8%, rgba(255,216,3,0.35) 93%, rgba(255,216,3,0.2) 96%, rgba(255,216,3,0) 98%);
+  padding: 0 4px; border-radius: 2px;
+}
+.handwritten { font-family: 'Caveat', cursive; font-weight: 600; }
+
+/* Nav */
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px;
+}
+.nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px;
+}
+.nav-logo {
+  font-size: 22px; font-weight: 900; color: var(--text);
+  text-decoration: none; letter-spacing: -0.5px;
+  position: relative; padding-bottom: 6px;
+}
+.nav-logo::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0;
+  height: 4px; background: var(--yellow);
+  border-radius: 2px;
+}
+.nav-right { display: flex; gap: 24px; align-items: center; }
+.nav-right a {
+  color: var(--text); font-size: 14px; font-weight: 600;
+  text-decoration: none;
+}
+.nav-right a.active {
+  text-decoration: underline;
+  text-decoration-color: var(--yellow);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+.btn-green {
+  display: inline-flex; align-items: center;
+  background: var(--green); color: #fff;
+  padding: 10px 20px; border-radius: var(--radius-lg);
+  font-size: 14px; font-weight: 700;
+  border: none; cursor: pointer; text-decoration: none;
+  transition: all .2s;
+  box-shadow: 0 2px 8px rgba(29,185,84,.15);
+}
+.btn-green:hover { background: var(--green-hover); color: #fff; text-decoration: none; }
+
+/* Content area */
+.page-container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 80px 24px 120px;
+}
+.page-label {
+  font-family: 'Caveat', cursive;
+  font-size: 22px; color: var(--text-mid);
+  margin-bottom: 8px; display: block;
+  font-weight: 700;
+}
+.page-title {
+  font-size: clamp(36px, 5vw, 48px);
+  font-weight: 900; letter-spacing: -1px;
+  line-height: 1.1; margin-bottom: 12px;
+}
+.page-updated {
+  font-size: 14px; color: var(--text-faint);
+  margin-bottom: 50px;
+}
+
+/* Section styling */
+.legal-section { margin-bottom: 48px; }
+.legal-section h2 {
+  font-size: 22px; font-weight: 900;
+  margin-bottom: 16px; color: var(--text);
+  padding-bottom: 8px;
+  border-bottom: 3px solid var(--yellow);
+  display: inline-block;
+}
+.legal-section p {
+  font-size: 16px; color: var(--text-mid);
+  line-height: 1.8; margin-bottom: 16px;
+}
+.legal-section ul {
+  list-style: none; margin: 16px 0; padding: 0;
+}
+.legal-section ul li {
+  font-size: 16px; color: var(--text-mid);
+  padding: 8px 0 8px 32px; position: relative;
+  line-height: 1.7;
+}
+.legal-section ul li::before {
+  content: ''; position: absolute; left: 0; top: 12px;
+  width: 16px; height: 16px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8 L7 12 L13 4' stroke='%231db954' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat;
+}
+
+/* Callout box */
+.callout {
+  background: rgba(255,216,3,0.08);
+  border: 2px solid rgba(255,216,3,0.25);
+  border-radius: var(--radius-xl);
+  padding: 28px 32px;
+  margin: 32px 0;
+}
+.callout h3 {
+  font-size: 18px; font-weight: 900;
+  margin-bottom: 8px; margin-top: 0;
+  color: var(--text);
+}
+.callout p {
+  font-size: 16px; color: var(--text-mid);
+  line-height: 1.7; margin-bottom: 0;
+}
+
+/* Info box */
+.info-box {
+  background: var(--border-light);
+  border-left: 4px solid var(--green);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px 28px;
+  margin: 40px 0;
+}
+.info-box h3 {
+  color: var(--green); font-size: 18px;
+  font-weight: 900; margin-top: 0; margin-bottom: 8px;
+}
+.info-box p {
+  font-size: 16px; color: var(--text-mid);
+  margin-bottom: 8px;
+}
+.info-box a { color: var(--green); font-weight: 600; }
+
+/* Footer */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 40px 24px; text-align: center;
+  background: var(--white);
+}
+.foot-links { display: flex; justify-content: center; gap: 28px; margin-bottom: 16px; flex-wrap: wrap; }
+.foot-links a { color: var(--text-mid); font-size: 14px; text-decoration: none; font-weight: 500; }
+.foot-links a:hover { color: var(--text); }
+.foot-copy { font-size: 13px; color: var(--text-light); }
+
+@media(max-width:768px) {
+  .nav-right a:not(.btn-green) { display: none; }
+  .page-container { padding: 60px 20px 80px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">DealsOnRent</a>
+    <div class="nav-right">
+      <a href="/">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="about.html" class="active">About</a>
+      <a href="/explorer.html" class="btn-green">Browse Deals</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-container">
+  <span class="page-label">The honest version</span>
+  <h1 class="page-title">About DealsOnRent</h1>
+  <p class="page-updated">Last updated: March 2026</p>
+
+  <div class="legal-section">
+    <h2>What This Is</h2>
+    <p>DealsOnRent is a free tool that curates apartment deals in Austin, TX. We search public listings on sites like Apartments.com and Zillow to find move-in specials, free months, reduced deposits, and other deals that aren't always easy to find.</p>
+    <p>That's it. We look for deals so you don't have to.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>What This Isn't</h2>
+    <p>We're not a real estate broker, apartment locator service, or property management company. We don't verify deals in person. We aggregate publicly available information to save you time.</p>
+    <div class="callout">
+      <h3>Always verify</h3>
+      <p>Deals change fast. <span class="highlight">Always confirm deals directly with the property</span> before making any decisions. We do our best to keep things current, but we can't guarantee every listing is still active.</p>
+    </div>
+  </div>
+
+  <div class="legal-section">
+    <h2>Why We Built This</h2>
+    <p>Finding apartment deals is hard. Move-in specials and concessions exist, but they're scattered across different sites and change weekly. Some are buried in listing descriptions. Others aren't advertised online at all.</p>
+    <p>We built DealsOnRent to <span class="highlight">put all the deals in one place</span>. No more opening ten tabs and scrolling through hundreds of listings hoping to spot a discount.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>How The Data Works</h2>
+    <p>We source deal information from public listings on major apartment sites. Deals are curated and organized, but we can't guarantee accuracy. Properties change their specials frequently, so always verify before signing a lease.</p>
+    <ul>
+      <li>Data is sourced from publicly available apartment listings</li>
+      <li>Deals are curated and organized by type (free months, reduced deposits, waived fees)</li>
+      <li>We update regularly, but specials can change or expire at any time</li>
+      <li>We are not affiliated with any property or listing platform</li>
+    </ul>
+  </div>
+
+  <div class="legal-section">
+    <h2>Contact</h2>
+    <p>Questions, feedback, or want to see your city added? We'd like to hear from you.</p>
+    <div class="info-box">
+      <h3>Get in touch</h3>
+      <p>Email us at <a href="mailto:support@dealsonrent.com">support@dealsonrent.com</a></p>
+    </div>
+  </div>
+
+  <div class="legal-section">
+    <h2>Coming Soon</h2>
+    <p>We're starting with Austin, but we're not stopping here.</p>
+    <ul>
+      <li>More Texas cities: Dallas, Houston, San Antonio</li>
+      <li>Then expanding nationally</li>
+    </ul>
+    <p>Want to know when we launch in your city? <a href="mailto:support@dealsonrent.com?subject=Add%20me%20to%20the%20update%20list">Send us a quick email</a> and we'll let you know.</p>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="foot-links">
+    <a href="/">Home</a>
+    <a href="explorer.html">Explorer</a>
+    <a href="calculator.html">Calculator</a>
+    <a href="about.html">About</a>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="mailto:support@dealsonrent.com">Contact</a>
+  </div>
+  <p class="foot-copy">&copy; 2026 DealsOnRent. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
