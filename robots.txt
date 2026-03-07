@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# AI Agent Discovery
+# LLM-optimized documentation for AI agents
+Llms-txt: https://clawed100.github.io/dealsonrent/llms.txt
+
+Sitemap: https://clawed100.github.io/dealsonrent/sitemap.xml

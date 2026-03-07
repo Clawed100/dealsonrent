@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms of Service — DealsOnRent</title>
+<meta name="description" content="Terms of Service for DealsOnRent. Read our terms before purchasing.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --white: #ffffff;
+  --text: #1d2d35;
+  --text-mid: #4a5f6f;
+  --text-light: #7a8fa3;
+  --text-faint: #9ba8b5;
+  --yellow: #ffd803;
+  --green: #1db954;
+  --green-hover: #18a34a;
+  --border: #e2e8f0;
+  --border-light: #f0f4f8;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--white);
+  color: var(--text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  font-size: 17px;
+}
+a { color: var(--text); text-decoration: underline; }
+a:hover { text-decoration-color: var(--yellow); text-decoration-thickness: 3px; }
+::selection { background: rgba(255,216,3,0.2); }
+.highlight {
+  background: linear-gradient(104deg, rgba(255,216,3,0) 0.9%, rgba(255,216,3,0.3) 2.4%, rgba(255,216,3,0.5) 5.8%, rgba(255,216,3,0.35) 93%, rgba(255,216,3,0.2) 96%, rgba(255,216,3,0) 98%);
+  padding: 0 4px; border-radius: 2px;
+}
+.handwritten { font-family: 'Caveat', cursive; font-weight: 600; }
+
+/* Nav — same as main site */
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px;
+}
+.nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px;
+}
+.nav-logo {
+  font-size: 22px; font-weight: 900; color: var(--text);
+  text-decoration: none; letter-spacing: -0.5px;
+  position: relative; padding-bottom: 6px;
+}
+.nav-logo::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0;
+  height: 4px; background: var(--yellow);
+  border-radius: 2px;
+}
+.nav-right { display: flex; gap: 24px; align-items: center; }
+.nav-right a {
+  color: var(--text); font-size: 14px; font-weight: 600;
+  text-decoration: none;
+}
+.btn-green {
+  display: inline-flex; align-items: center;
+  background: var(--green); color: #fff;
+  padding: 10px 20px; border-radius: var(--radius-lg);
+  font-size: 14px; font-weight: 700;
+  border: none; cursor: pointer; text-decoration: none;
+  transition: all .2s;
+  box-shadow: 0 2px 8px rgba(29,185,84,.15);
+}
+.btn-green:hover { background: var(--green-hover); color: #fff; text-decoration: none; }
+
+/* Content area */
+.page-container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 80px 24px 120px;
+}
+.page-label {
+  font-family: 'Caveat', cursive;
+  font-size: 22px; color: var(--text-mid);
+  margin-bottom: 8px; display: block;
+  font-weight: 700;
+}
+.page-title {
+  font-size: clamp(36px, 5vw, 48px);
+  font-weight: 900; letter-spacing: -1px;
+  line-height: 1.1; margin-bottom: 12px;
+}
+.page-updated {
+  font-size: 14px; color: var(--text-faint);
+  margin-bottom: 50px;
+}
+
+/* Section styling */
+.legal-section { margin-bottom: 48px; }
+.legal-section h2 {
+  font-size: 22px; font-weight: 900;
+  margin-bottom: 16px; color: var(--text);
+  padding-bottom: 8px;
+  border-bottom: 3px solid var(--yellow);
+  display: inline-block;
+}
+.legal-section h3 {
+  font-size: 17px; font-weight: 800;
+  margin-top: 24px; margin-bottom: 10px;
+  color: var(--text);
+}
+.legal-section p {
+  font-size: 16px; color: var(--text-mid);
+  line-height: 1.8; margin-bottom: 16px;
+}
+.legal-section ul, .legal-section ol {
+  list-style: none; margin: 16px 0; padding: 0;
+}
+.legal-section ul li, .legal-section ol li {
+  font-size: 16px; color: var(--text-mid);
+  padding: 8px 0 8px 32px; position: relative;
+  line-height: 1.7;
+}
+.legal-section ul li::before {
+  content: ''; position: absolute; left: 0; top: 12px;
+  width: 16px; height: 16px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8 L7 12 L13 4' stroke='%231db954' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat;
+}
+
+/* Callout box */
+.callout {
+  background: rgba(255,216,3,0.08);
+  border: 2px solid rgba(255,216,3,0.25);
+  border-radius: var(--radius-xl);
+  padding: 28px 32px;
+  margin: 32px 0;
+}
+.callout h3 {
+  font-size: 18px; font-weight: 900;
+  margin-bottom: 8px; margin-top: 0;
+  color: var(--text);
+}
+.callout p {
+  font-size: 16px; color: var(--text-mid);
+  line-height: 1.7; margin-bottom: 0;
+}
+
+/* Info box (for contact) */
+.info-box {
+  background: var(--border-light);
+  border-left: 4px solid var(--green);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 24px 28px;
+  margin: 40px 0;
+}
+.info-box h3 {
+  color: var(--green); font-size: 18px;
+  font-weight: 900; margin-top: 0; margin-bottom: 8px;
+}
+.info-box p {
+  font-size: 16px; color: var(--text-mid);
+  margin-bottom: 8px;
+}
+.info-box a { color: var(--green); font-weight: 600; }
+
+/* Footer — same as main site */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 40px 24px; text-align: center;
+  background: var(--white);
+}
+.foot-links { display: flex; justify-content: center; gap: 28px; margin-bottom: 16px; flex-wrap: wrap; }
+.foot-links a { color: var(--text-mid); font-size: 14px; text-decoration: none; font-weight: 500; }
+.foot-links a:hover { color: var(--text); }
+.foot-copy { font-size: 13px; color: var(--text-light); }
+
+/* Success page specifics */
+.success-hero {
+  text-align: center;
+  padding: 100px 24px 80px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+.success-check {
+  width: 120px; height: 120px;
+  margin: 0 auto 40px;
+  background: var(--green);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  animation: popIn .5s ease-out;
+}
+@keyframes popIn {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.success-hero h1 {
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 900; letter-spacing: -1.2px;
+  margin-bottom: 16px; line-height: 1.1;
+}
+.success-hero .sub {
+  font-size: 19px; color: var(--text-mid);
+  line-height: 1.75; margin-bottom: 40px;
+}
+.steps-box {
+  background: var(--border-light);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  text-align: left;
+  margin: 40px auto;
+  max-width: 520px;
+}
+.steps-box h3 {
+  font-family: 'Caveat', cursive;
+  font-size: 22px; color: var(--text-mid);
+  margin-bottom: 20px;
+}
+.steps-box ol {
+  list-style: none; counter-reset: step; padding: 0;
+}
+.steps-box ol li {
+  counter-increment: step;
+  font-size: 16px; color: var(--text-mid);
+  padding: 12px 0 12px 48px; position: relative;
+  line-height: 1.65;
+  border-bottom: 1px solid var(--border);
+}
+.steps-box ol li:last-child { border-bottom: none; }
+.steps-box ol li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 10px;
+  width: 32px; height: 32px;
+  background: var(--yellow);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 900; font-size: 15px; color: var(--text);
+}
+.steps-box ol li strong { color: var(--text); }
+
+.email-alert {
+  background: rgba(255,216,3,0.12);
+  border: 2px solid rgba(255,216,3,0.3);
+  border-radius: var(--radius-lg);
+  padding: 20px 28px;
+  text-align: center;
+  margin: 32px auto;
+  max-width: 520px;
+}
+.email-alert p {
+  font-size: 16px; color: var(--text-mid);
+  margin: 0;
+}
+
+.btn-group {
+  display: flex; gap: 16px;
+  justify-content: center;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+.btn-outline {
+  display: inline-flex; align-items: center;
+  background: transparent; color: var(--text);
+  padding: 12px 24px; border-radius: var(--radius-lg);
+  font-size: 15px; font-weight: 600;
+  border: 2px solid var(--border); cursor: pointer;
+  text-decoration: none; transition: all .2s;
+}
+.btn-outline:hover { border-color: var(--yellow); background: rgba(255,216,3,0.05); text-decoration: none; }
+
+@media(max-width:768px) {
+  .nav-right a:not(.btn-green) { display: none; }
+  .page-container { padding: 60px 20px 80px; }
+  .success-hero { padding: 60px 20px; }
+  .steps-box { padding: 24px; }
+  .btn-group { flex-direction: column; align-items: center; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">DealsOnRent</a>
+    <div class="nav-right">
+      <a href="/">Home</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="/explorer.html" class="btn-green">Browse Deals</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-container">
+  <span class="page-label">Legal stuff</span>
+  <h1 class="page-title">Terms of Service</h1>
+  <p class="page-updated">Last updated: March 2026</p>
+
+  <div class="legal-section">
+    <h2>1. Acceptance of Terms</h2>
+    <p>By accessing and using DealsOnRent (the "Service"), you agree to be bound by these Terms. If you don't agree, please don't use our Service. We may update these terms at any time, and continued use constitutes your acceptance.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>2. Description of Service</h2>
+    <p>DealsOnRent provides <span class="highlight">market research data, deal listings, and guide materials</span> through free online tools (Explorer, Calculator, and Guides). Our Service delivers valuable intelligence about deals, pricing, and market opportunities.</p>
+    <div class="callout">
+      <h3>Important</h3>
+      <p>Our products are <span class="highlight">informational resources only</span> and are not a substitute for professional advice. We are not a broker, agent, locator service, or licensed intermediary for any transactions.</p>
+    </div>
+  </div>
+
+  <div class="legal-section">
+    <h2>3. Pricing</h2>
+    <p>DealsOnRent is currently <span class="highlight">free to use</span>. No payment is required.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>4. Refund Policy</h2>
+    <p>DealsOnRent is free. There are no purchases to refund.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>5. Data Accuracy</h2>
+    <p>While we strive to provide accurate and up-to-date information, we do not guarantee the accuracy, completeness, or timeliness of data provided. <span class="highlight">You are responsible for independently verifying all information</span> before making decisions based on our guides.</p>
+    <p>Market conditions change rapidly. Prices, deals, and availability may change without notice.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>6. Acceptable Use</h2>
+    <p>You agree to use this Service only for lawful purposes. Specifically, you agree not to:</p>
+    <ul>
+      <li>Redistribute, republish, or resell our products or content</li>
+      <li>Share your purchased files with others</li>
+      <li>Use the Service for commercial purposes without explicit permission</li>
+      <li>Use bots or automated tools to scrape our website</li>
+      <li>Attempt to reverse-engineer our data or methodology</li>
+    </ul>
+    <div class="callout">
+      <h3>Personal use only</h3>
+      <p>You may use purchased guides and data for your own personal benefit, but may not share or redistribute them in any form.</p>
+    </div>
+  </div>
+
+  <div class="legal-section">
+    <h2>7. Intellectual Property</h2>
+    <p>All content and materials provided by DealsOnRent are owned by or licensed to us. You are granted a limited, personal, non-exclusive license to use our products for personal purposes only. All rights not expressly granted are reserved.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>8. Email Communications</h2>
+    <p>By making a purchase, you consent to receive <span class="highlight">transactional emails</span> related to your order and product delivery. You may opt out of marketing emails at any time via the unsubscribe link.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>9. Limitation of Liability</h2>
+    <p>To the fullest extent permitted by law: DealsOnRent is provided "as is" without warranties of any kind. We are not liable for indirect, incidental, special, or consequential damages. Our liability is limited to the amount you paid for the product.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>10. Privacy</h2>
+    <p>Your use of our Service is also governed by our <a href="privacy.html">Privacy Policy</a>.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>11. Changes to Terms</h2>
+    <p>We reserve the right to modify these terms at any time. Changes will be posted on this page with an updated date. Your continued use means you accept the new terms.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>12. Governing Law</h2>
+    <p>These terms are governed by the laws of the State of Texas, USA.</p>
+  </div>
+
+  <div class="info-box">
+    <h3>Questions?</h3>
+    <p>If you have any questions about these terms, reach out:</p>
+    <p><a href="mailto:support@dealsonrent.com">support@dealsonrent.com</a></p>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="foot-links">
+    <a href="/">Home</a>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="eula.html">EULA</a>
+    <a href="mailto:support@dealsonrent.com">Contact</a>
+  </div>
+  <p class="foot-copy">&copy; 2026 DealsOnRent. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
